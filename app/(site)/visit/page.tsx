@@ -64,18 +64,36 @@ export default function VisitPage() {
               </dl>
             </div>
 
-            {/* Map */}
-            <div className="mt-6 overflow-hidden rounded border" style={{ borderColor: "var(--color-rule)" }}>
-              <iframe
-                title="Map to Il Localetto Rossi"
-                src={`https://www.google.com/maps?q=${MAPS_QUERY}&output=embed`}
-                width="100%"
-                height="320"
-                loading="lazy"
-                referrerPolicy="no-referrer-when-downgrade"
-                style={{ border: 0, display: "block" }}
-              />
-            </div>
+            {/* Directions card */}
+            <a
+              href={`https://www.google.com/maps/search/?api=1&query=${MAPS_QUERY}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group mt-6 block overflow-hidden rounded border"
+              style={{ borderColor: "var(--color-rule)" }}
+            >
+              <div className="relative flex h-[280px] items-center justify-center" style={{ background: "var(--color-espresso)" }}>
+                {/* subtle street-grid motif */}
+                <svg aria-hidden className="absolute inset-0 h-full w-full" style={{ opacity: 0.14 }} preserveAspectRatio="xMidYMid slice">
+                  <defs>
+                    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+                      <path d="M48 0H0V48" fill="none" stroke="var(--color-rule)" strokeWidth="1" />
+                    </pattern>
+                  </defs>
+                  <rect width="100%" height="100%" fill="url(#grid)" />
+                  <path d="M0 190 L520 140" stroke="var(--color-rule)" strokeWidth="3" fill="none" opacity="0.6" />
+                  <path d="M300 0 L340 280" stroke="var(--color-rule)" strokeWidth="3" fill="none" opacity="0.6" />
+                </svg>
+                <div className="relative text-center" style={{ color: "var(--color-ivory)" }}>
+                  <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="var(--color-terracotta)" strokeWidth="2" className="mx-auto" aria-hidden>
+                    <path d="M12 21s-7-6.3-7-11a7 7 0 1 1 14 0c0 4.7-7 11-7 11Z" fill="var(--color-terracotta)" stroke="none" />
+                    <circle cx="12" cy="10" r="2.5" fill="var(--color-ivory)" />
+                  </svg>
+                  <p className="t-small mt-3" style={{ color: "var(--color-ivory)" }}>106 Buena Vista Dr SE · Across from UNM</p>
+                  <span className="btn btn-ivory mt-4">Open in Google Maps</span>
+                </div>
+              </div>
+            </a>
           </div>
         </div>
       </section>
