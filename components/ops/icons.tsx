@@ -5,6 +5,8 @@ type IconProps = SVGProps<SVGSVGElement>;
 
 const base = (props: IconProps) => ({
   viewBox: "0 0 24 24",
+  width: 18,
+  height: 18,
   fill: "none",
   stroke: "currentColor",
   strokeWidth: 1.8,
