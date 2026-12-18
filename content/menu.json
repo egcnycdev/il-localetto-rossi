@@ -1,0 +1,218 @@
+{
+  "_source": "Toast online ordering (order.toasttab.com/online/il-localetto-rossi-...), captured 2026-12-18. Real menu + prices — do not edit prices without re-checking Toast. '+' = starting price with options; OUT_OF_STOCK reflects Toast at capture time.",
+  "currency": "USD",
+  "featured": ["House Made Lasagna", "Chicken Carbonara", "Creme Brule"],
+  "categories": [
+    {
+      "name": "Chef Specials",
+      "items": [
+        { "name": "Artichoke & Crab Dip", "price": 14.00 },
+        { "name": "Lobster Ravioli", "price": 29.00 },
+        { "name": "Lemon Dream Cake", "price": 9.00, "outOfStock": true }
+      ]
+    },
+    {
+      "name": "Appetizers",
+      "items": [
+        { "name": "Pan Della Casa", "price": 3.00, "desc": "Toasted baguette served with our house Calabrian chili & olive oil." },
+        { "name": "Italian Sausage & Polenta", "price": 15.00, "desc": "House-made Italian sausage link over creamy polenta, topped with a red wine tomato sauce and roasted bell peppers, finished with Parmesan and fresh basil." },
+        { "name": "Mushroom Bruschetta", "price": 15.00, "desc": "Toasted crostini topped with sautéed wild mushrooms, diced tomatoes, caramelized onions, and Boursin cheese." },
+        { "name": "Fried Brie Bites", "price": 14.00, "desc": "Golden-fried double-cream Brie with strawberry sauce, finished with a sweet and spicy Calabrian chili gastrique and Parmesan crostini." },
+        { "name": "Crispy Calamari", "price": 17.00, "desc": "Crispy breaded calamari, served with our signature marinara & lemon aioli." },
+        { "name": "Funghi Arancini", "price": 14.00, "desc": "Crispy arancini filled with mushrooms and fresh mozzarella, served with a porcini cream sauce and freshly grated Parmigiano." }
+      ]
+    },
+    {
+      "name": "Zuppa & Insalate",
+      "items": [
+        { "name": "Caesar Salad", "price": 6.00, "priceFrom": true, "desc": "Romaine, croutons, and Parmesan tossed in Caesar dressing." },
+        { "name": "Caprese Salad", "price": 9.00, "desc": "Marinated tomatoes, fresh mozzarella, basil & balsamic reduction." },
+        { "name": "Strawberry Burrata", "price": 7.00, "priceFrom": true, "desc": "Fresh spring greens, pickled fennel, strawberries, candied walnuts, creamy burrata, and aged balsamic vinaigrette." },
+        { "name": "Beet Salad", "price": 7.00, "priceFrom": true, "desc": "Baby arugula, fennel, balsamic vinaigrette, candied walnuts, and feta over roasted red beets." },
+        { "name": "Pomodoro Zuppa", "price": 6.00, "priceFrom": true, "desc": "Creamy tomato bisque topped with crispy croutons & Parmesan." }
+      ]
+    },
+    {
+      "name": "Classic Dishes",
+      "items": [
+        { "name": "Chicken Parmesan Romano", "price": 22.00, "desc": "Breaded chicken breast topped with roasted marinara and mozzarella, linguine in a creamy pesto sauce." },
+        { "name": "Eggplant Parmesan Romano", "price": 19.00, "desc": "Breaded eggplant topped with roasted marinara and fresh mozzarella, linguine in a creamy pesto sauce." },
+        { "name": "Pesto Tortellini", "price": 19.00, "desc": "Cheese-filled tortelloni with sautéed wild mushrooms, sun-dried tomatoes, and red onions in a creamy pesto sauce, topped with Gorgonzola and basil." },
+        { "name": "Ravioli", "price": 24.00, "desc": "Mushroom and kale filled ravioli in a creamy button mushroom sauce with caramelized onions, sweet peas, and wild mushrooms, finished with shaved Parmesan, crispy kale, and truffle oil." },
+        { "name": "Frutti Di Mare", "price": 34.00, "desc": "Linguine in a spicy coastal tomato sauce with baby scallops, shrimp, mussels, and clams, finished with fresh basil." },
+        { "name": "Veal Piccata", "price": 32.00 },
+        { "name": "Cherry Wine Steak Pasta", "price": 29.00, "desc": "Beef tips, red onions, wild mushrooms, and spinach in a rich cherry wine sauce, tossed with penne and finished with feta." },
+        { "name": "Sausage Arrabbiata", "price": 23.00, "desc": "Red wine-roasted tomato arrabbiata with ground Italian sausage, caramelized onions, and New Mexico green chile, tossed with penne and topped with a grilled sausage link." },
+        { "name": "Gnocchi Ai Funghi", "price": 19.00, "desc": "Hand-rolled gnocchi in a truffle-infused cream of button and wild mushrooms, finished with creamy burrata." },
+        { "name": "House Made Lasagna", "price": 24.00, "desc": "House-made lasagna layered with our signature meat sauce, ricotta, and roasted marinara, finished with melted mozzarella." },
+        { "name": "Chicken Carbonara", "price": 22.00, "desc": "Crispy bacon, sautéed red onions, sweet peas, fresh sage, house carbonara sauce, tossed with spaghetti, topped with crispy Romano chicken." },
+        { "name": "Pasta Alla Bolognese", "price": 20.00, "desc": "Pork and beef ragù alla Bolognese with roasted marinara and creamy Alfredo, tossed with penne and finished with Parmesan." },
+        { "name": "Spaghetti & Meatballs", "price": 19.00, "desc": "Roasted marinara, beef and pork meatballs, spaghetti, basil & Parmesan." },
+        { "name": "Scampi", "price": 24.00, "desc": "Spaghetti in our signature scampi sauce with asparagus, marinated tomatoes, and capers; choice of pan-seared chicken or sautéed shrimp." },
+        { "name": "NM GC Romano Mac & Cheese", "price": 21.00, "desc": "Trio of Italian cheeses, fire-roasted New Mexico green chile, sweet corn and grilled bell peppers, tossed in campanelle, finished with Romano chicken." },
+        { "name": "Pork Belly Mac & Cheese", "price": 21.00, "desc": "Parmesan-mascarpone cream sauce, broccolini, campanelle, topped with crispy pork belly glazed in truffle honey." },
+        { "name": "Shrimp & Crab Mac & Cheese", "price": 24.00, "desc": "Sautéed shrimp and crab with cherry tomatoes in our creamy coastal rosa sauce, tossed in campanelle, finished with Parmesan toasted breadcrumbs." }
+      ]
+    },
+    {
+      "name": "Main Courses",
+      "items": [
+        { "name": "Risotto Pork Belly", "price": 26.00, "desc": "Slow-braised pork belly over creamy risotto with crispy pancetta and sweet peas, topped with roasted rainbow baby carrots." },
+        { "name": "Salmone Della Casa", "price": 26.00, "desc": "8oz grilled Atlantic salmon, garlic mashed potatoes, grilled asparagus, finished with lemon butter caper sauce." },
+        { "name": "Chicken Marsala", "price": 24.00, "desc": "Pan-seared chicken breast, garlic mashed potatoes, grilled broccolini, sautéed mushrooms, house marsala sauce." },
+        { "name": "Mario's Steak Frites", "price": 32.00, "desc": "10oz ribeye glazed in a marsala wine sauce with sautéed mushrooms, paired with crispy Romano frites." },
+        { "name": "Pork Loin Saltimbocca", "price": 26.00, "desc": "Lightly breaded pork loin wrapped in prosciutto and sage, finished with lemon-butter caper sauce; marinated tomatoes, feta, mashed potatoes, and grilled asparagus." }
+      ]
+    },
+    {
+      "name": "Protein Add-ons",
+      "items": [
+        { "name": "8 oz. Grilled Salmon", "price": 15.00 },
+        { "name": "Sautéed Shrimp", "price": 7.00 },
+        { "name": "Meatballs", "price": 6.00 },
+        { "name": "Crispy Romano Chicken", "price": 6.00 },
+        { "name": "Grounded Sausage", "price": 5.00 },
+        { "name": "Grilled Chicken", "price": 6.00 },
+        { "name": "Pan Seared Chicken", "price": 6.00 },
+        { "name": "Sausage Link", "price": 7.00 },
+        { "name": "Slow Braised Pork Belly", "price": 8.00 },
+        { "name": "10 Oz. Rib Eye", "price": 22.00 }
+      ]
+    },
+    {
+      "name": "Desserts",
+      "items": [
+        { "name": "Tiramisu", "price": 9.00 },
+        { "name": "Cannoli", "price": 8.00 },
+        { "name": "Chocolate Cake", "price": 10.00 },
+        { "name": "Creme Brule", "price": 9.00 },
+        { "name": "Pistachio Cheesecake", "price": 10.00 },
+        { "name": "Affogato", "price": 9.00 },
+        { "name": "Gelato", "price": 7.00 },
+        { "name": "Sorbet", "price": 7.00 },
+        { "name": "Classic Panettone", "price": 36.99 },
+        { "name": "Chocolate Chip Candied Pear Panettone", "price": 36.99 },
+        { "name": "Pistachio Panettone", "price": 36.99 },
+        { "name": "Outside Dessert Fee", "price": 15.00 }
+      ]
+    },
+    {
+      "name": "Beverages",
+      "items": [
+        { "name": "San Benedetto", "price": 4.00 },
+        { "name": "San Pellegrino", "price": 4.00 },
+        { "name": "Iced Tea or Hot Tea", "price": 3.50 },
+        { "name": "House Lavazza Coffee (Regular or Decaf)", "price": 3.50 },
+        { "name": "Coke Products", "price": 3.50 },
+        { "name": "Sparkling Lemonade", "price": 4.00 },
+        { "name": "Arnold Palmer", "price": 4.00 },
+        { "name": "Peach Tea", "price": 4.00 },
+        { "name": "Shirley Temple", "price": 4.00 },
+        { "name": "Cherry Limeade", "price": 4.00 },
+        { "name": "Italian Cream Soda", "price": 5.00 },
+        { "name": "Kid Beverage", "price": 1.99 },
+        { "name": "Cappuccino", "price": 4.50 },
+        { "name": "Latte", "price": 4.50 },
+        { "name": "Americano", "price": 4.00 },
+        { "name": "Single Espresso", "price": 4.00 },
+        { "name": "Double Espresso", "price": 7.00 }
+      ]
+    },
+    {
+      "name": "Kids Menu",
+      "items": [
+        { "name": "Chicken Fingers", "price": 9.99 },
+        { "name": "Kids Butter Noodles", "price": 8.99 },
+        { "name": "Kids Mac & Cheese", "price": 9.99 },
+        { "name": "Kids Spaghetti Meatball", "price": 9.99 },
+        { "name": "Kids Linguini Shrimp Alfredo", "price": 9.99 },
+        { "name": "Kids Campanelle Shrimp w/ Marinara", "price": 9.99 }
+      ]
+    },
+    {
+      "name": "Build Your Own Pasta",
+      "note": "Choose your pasta type.",
+      "items": [
+        { "name": "Campanelle", "price": 16.00 },
+        { "name": "Cheese Tortelloni", "price": 19.00 },
+        { "name": "Penne", "price": 16.00 },
+        { "name": "Gluten-Free Pasta", "price": 16.00 },
+        { "name": "Gnocchi", "price": 17.00 },
+        { "name": "Linguini", "price": 16.00 },
+        { "name": "Spaghetti", "price": 16.00 }
+      ]
+    }
+  ],
+  "catering": {
+    "note": "Catering sizes serve groups. Inquire by phone.",
+    "categories": [
+      {
+        "name": "Appetizers & Salads",
+        "items": [
+          { "name": "Pan Della Casa (24 slices)", "price": 15.00 },
+          { "name": "Italian Sausage & Polenta", "price": 60.00 },
+          { "name": "Funghi Arancini", "price": 60.00 },
+          { "name": "Fried Brie Bites", "price": 60.00 },
+          { "name": "Caesar", "price": 30.00 },
+          { "name": "Caprese", "price": 35.00 },
+          { "name": "Strawberry Burrata", "price": 35.00 }
+        ]
+      },
+      {
+        "name": "Main Courses",
+        "items": [
+          { "name": "Pork Belly Risotto", "price": 95.00 },
+          { "name": "Chicken Marsala", "price": 95.00 },
+          { "name": "Salmone della Casa", "price": 95.00 }
+        ]
+      },
+      {
+        "name": "Catering-Size Pastas",
+        "items": [
+          { "name": "Chicken Parmesan Romano", "price": 90.00 },
+          { "name": "Eggplant Parmesan Romano", "price": 85.00 },
+          { "name": "Pesto Tortelloni", "price": 90.00 },
+          { "name": "Chicken Carbonara", "price": 90.00 },
+          { "name": "Pasta alla Bolognese", "price": 85.00 },
+          { "name": "Spaghetti & Meatballs", "price": 85.00 },
+          { "name": "Scampi (Chicken or Shrimp)", "price": 90.00 },
+          { "name": "Sausage Arrabbiata", "price": 90.00 },
+          { "name": "House-Made Lasagna", "price": 95.00 },
+          { "name": "Cherry Wine Steak Pasta", "price": 90.00 },
+          { "name": "NM Green Chile Mac & Cheese", "price": 90.00 },
+          { "name": "Pork Belly Mac", "price": 90.00 }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "items": [
+          { "name": "Cheesecake", "price": 37.00 },
+          { "name": "Tiramisu", "price": 37.00 },
+          { "name": "Cannoli", "price": 37.00 },
+          { "name": "Chocolate Cake", "price": 37.00 }
+        ]
+      }
+    ]
+  },
+  "lunch": {
+    "note": "Lunch items marked OUT OF STOCK on Toast at capture time.",
+    "categories": [
+      {
+        "name": "Italian-Style Lunch Subs",
+        "items": [
+          { "name": "Chicken Parm Sub", "price": 16.00, "outOfStock": true },
+          { "name": "Eggplant Parm Sub", "price": 16.00, "outOfStock": true },
+          { "name": "Caprese Sub", "price": 16.00, "outOfStock": true },
+          { "name": "Italian Sausage Sub", "price": 16.00, "outOfStock": true },
+          { "name": "Meatball Sub", "price": 16.00, "outOfStock": true }
+        ]
+      },
+      {
+        "name": "Grilled Cheese & Zuppa",
+        "items": [
+          { "name": "Grilled Cheese & Cup of Zuppa", "price": 15.00, "outOfStock": true }
+        ]
+      }
+    ]
+  }
+}

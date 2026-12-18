@@ -1,0 +1,32 @@
+{
+  "name": "Il Localetto Rossi",
+  "tagline": "A Taste of Italy",
+  "city": "Albuquerque",
+  "address": {
+    "street": "106 Buena Vista Dr SE",
+    "city": "Albuquerque",
+    "state": "NM",
+    "zip": "87106",
+    "full": "106 Buena Vista Dr SE, Albuquerque, NM 87106",
+    "note": "Right across from UNM"
+  },
+  "phone": "505-355-5953",
+  "phoneHref": "tel:+15053555953",
+  "reservations": "Phone only",
+  "ordering": {
+    "provider": "Toast",
+    "url": "https://order.toasttab.com/online/il-localetto-rossi-106-buena-vista-dr-south-east",
+    "label": "Order pickup"
+  },
+  "catering": {
+    "method": "phone",
+    "note": "Catering inquiries by phone; online form hidden pending a destination inbox."
+  },
+  "hours": [
+    { "days": "Monday", "time": "12–9 PM" },
+    { "days": "Tuesday–Thursday", "time": "11 AM–9 PM" },
+    { "days": "Friday–Saturday", "time": "11 AM–10 PM" },
+    { "days": "Sunday", "time": "11 AM–9 PM" }
+  ],
+  "_source": "rossi-design-system.json + Toast ordering page (2026-12-18). Do not fabricate; verify before launch."
+}

@@ -1,0 +1,166 @@
+@import "tailwindcss";
+
+/* ============================================================
+   Il Localetto Rossi — design tokens
+   Source of truth: design/rossi-design-system.json + handoff.
+   Brand foundation only; ERP semantic tokens are defined
+   separately in the /ops layer, not reused from these.
+   ============================================================ */
+
+@theme {
+  /* Brand colors (exact from design system) */
+  --color-ivory: #f7f1e6;      /* rgb(247,241,230) */
+  --color-parchment: #ebe0cc;  /* rgb(235,224,204) */
+  --color-espresso: #2a1f18;   /* rgb(42,31,24)   */
+  --color-soft: #5c4e42;       /* rgb(92,78,66)   */
+  --color-olive: #4b5230;      /* rgb(75,82,48)   */
+  --color-terracotta: #9a4426; /* rgb(154,68,38)  */
+  --color-brass: #7c5e26;      /* rgb(124,94,38)  */
+  --color-rule: #d5c8b0;       /* rgb(213,200,176)*/
+
+  /* Fonts (wired by next/font in layout.tsx) */
+  --font-display: var(--font-gilda), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-figtree), ui-sans-serif, system-ui, -apple-system, sans-serif;
+
+  /* Layout */
+  --spacing-cap: 1104px;
+  --radius-image: 4px;
+
+  --breakpoint-rtablet: 810px;
+  --breakpoint-rdesktop: 1200px;
+}
+
+:root {
+  color-scheme: light;
+  /* Section padding (vertical / horizontal) — phone default */
+  --section-py: 48px;
+  --section-px: 24px;
+}
+@media (min-width: 810px) {
+  :root { --section-py: 64px; --section-px: 32px; }
+}
+@media (min-width: 1200px) {
+  :root { --section-py: 80px; --section-px: 48px; }
+}
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  background: var(--color-ivory);
+  color: var(--color-espresso);
+  font-family: var(--font-sans);
+  font-size: 17px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection { background: var(--color-terracotta); color: var(--color-ivory); }
+
+/* ---------- Layout helpers ---------- */
+.container-rossi {
+  width: 100%;
+  max-width: var(--spacing-cap);
+  margin-inline: auto;
+  padding-inline: var(--section-px);
+}
+.section { padding-block: var(--section-py); }
+
+/* ---------- Typography presets (responsive, match Framer breakpoints) ---------- */
+.t-display {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 52px;
+  line-height: 1.02;
+  letter-spacing: -0.01em;
+}
+.t-heading {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 40px;
+  line-height: 1.05;
+}
+.t-subheading {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 25px;
+  line-height: 1.18;
+}
+.t-lead {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 22px;
+  line-height: 1.25;
+}
+.t-body { font-family: var(--font-sans); font-weight: 400; font-size: 17px; line-height: 1.55; }
+.t-small { font-family: var(--font-sans); font-weight: 400; font-size: 14px; line-height: 1.5; }
+.t-label {
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: 13px;
+  line-height: 1.35;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-brass);
+}
+@media (min-width: 810px) {
+  .t-display { font-size: 72px; }
+  .t-heading { font-size: 54px; }
+  .t-subheading { font-size: 28px; }
+  .t-lead { font-size: 25px; }
+}
+@media (min-width: 1200px) {
+  .t-display { font-size: 96px; }
+  .t-heading { font-size: 68px; }
+  .t-subheading { font-size: 30px; }
+  .t-lead { font-size: 28px; }
+}
+
+/* ---------- Buttons (LunettaKit BookButton spec) ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 46px;
+  padding: 10px 22px;
+  border-radius: 4px;
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: 15.5px;
+  line-height: 1.2;
+  text-decoration: none;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+.btn-primary { background: var(--color-terracotta); color: var(--color-ivory); }
+.btn-primary:hover { background: var(--color-espresso); }
+.btn-ghost { background: transparent; color: var(--color-espresso); border-color: var(--color-espresso); }
+.btn-ghost:hover { background: var(--color-espresso); color: var(--color-ivory); }
+.btn-ivory { background: var(--color-ivory); color: var(--color-espresso); border-color: var(--color-rule); }
+.btn-ivory:hover { background: var(--color-parchment); }
+.btn:focus-visible { outline: 3px solid var(--color-olive); outline-offset: 3px; }
+
+a { color: inherit; }
+a:focus-visible, button:focus-visible, [tabindex]:focus-visible {
+  outline: 3px solid var(--color-olive);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+.rossi-img { border-radius: var(--radius-image); object-fit: cover; }
+
+/* Arched / half-circle hero mask used across page heroes */
+.mask-dome { -webkit-mask-image: radial-gradient(ellipse 100% 100% at 50% 100%, #000 99%, transparent 100%); mask-image: radial-gradient(ellipse 100% 100% at 50% 100%, #000 99%, transparent 100%); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.001ms !important; transition-duration: 0.001ms !important; scroll-behavior: auto !important; }
+}
+
+.skip-link {
+  position: absolute; left: 8px; top: -48px; z-index: 100;
+  background: var(--color-espresso); color: var(--color-ivory);
+  padding: 10px 16px; border-radius: 4px; transition: top 0.15s ease;
+}
+.skip-link:focus { top: 8px; }

@@ -1,0 +1,706 @@
+{
+  "name": "Il Localetto Rossi — Website Design System",
+  "version": "1.0",
+  "scope": "Existing website only; brand foundation for an ERP agent, not an ERP product specification.",
+  "brand": {
+    "personality": [
+      "warm",
+      "affordable",
+      "family-style",
+      "old-school Italian",
+      "unpretentious"
+    ],
+    "avoid": [
+      "fine-dining luxury",
+      "invented stock imagery",
+      "decorative complexity in operational UI"
+    ]
+  },
+  "colors": [
+    {
+      "id": "31e64e4b-fd12-4253-80c5-500090f88886",
+      "name": "Ivory",
+      "type": "ColorStyleTokenNode",
+      "light": "rgb(247, 241, 230)"
+    },
+    {
+      "id": "fa52ed5f-e867-4547-b3fd-a9f0f3528b2c",
+      "name": "Parchment",
+      "type": "ColorStyleTokenNode",
+      "light": "rgb(235, 224, 204)"
+    },
+    {
+      "id": "2003c370-d053-4fe5-b458-18580f05fa4f",
+      "name": "Espresso",
+      "type": "ColorStyleTokenNode",
+      "light": "rgb(42, 31, 24)"
+    },
+    {
+      "id": "f1e6e3d2-2c0b-4ae7-aa51-f7fb67b9af91",
+      "name": "Soft Text",
+      "type": "ColorStyleTokenNode",
+      "light": "rgb(92, 78, 66)"
+    },
+    {
+      "id": "00120a6a-6185-488e-bde5-87e04a968c49",
+      "name": "Olive",
+      "type": "ColorStyleTokenNode",
+      "light": "rgb(75, 82, 48)"
+    },
+    {
+      "id": "9a313a7f-84db-490d-b370-14332b31e66f",
+      "name": "Terracotta",
+      "type": "ColorStyleTokenNode",
+      "light": "rgb(154, 68, 38)"
+    },
+    {
+      "id": "451b2ec0-9654-4f53-9273-3db0ed300b9f",
+      "name": "Brass",
+      "type": "ColorStyleTokenNode",
+      "light": "rgb(124, 94, 38)"
+    },
+    {
+      "id": "63c55db7-f5b0-4946-84c0-fe151ed2dce7",
+      "name": "Rule",
+      "type": "ColorStyleTokenNode",
+      "light": "rgb(213, 200, 176)"
+    }
+  ],
+  "typography": [
+    {
+      "id": "I1Q7Dju_2",
+      "name": "Display",
+      "type": "TextStylePresetNode",
+      "fontName": "Gilda Display",
+      "fontSize": "96px",
+      "fontWeight": 400,
+      "fontStyle": "normal",
+      "lineHeight": "1.02em",
+      "textColor": "var(--token-2003c370-d053-4fe5-b458-18580f05fa4f)",
+      "tag": "h1",
+      "breakpoint": {
+        "default": {
+          "minWidth": "1200px",
+          "fontSize": "96px",
+          "lineHeight": "1.02em",
+          "paragraphSpacing": "0px"
+        },
+        "medium": {
+          "minWidth": "810px",
+          "fontSize": "72px",
+          "lineHeight": "1.02em",
+          "paragraphSpacing": "0px"
+        },
+        "small": {
+          "minWidth": "0px",
+          "fontSize": "52px",
+          "lineHeight": "1.02em",
+          "paragraphSpacing": "0px"
+        }
+      }
+    },
+    {
+      "id": "NgyjNrM5Q",
+      "name": "Heading",
+      "type": "TextStylePresetNode",
+      "fontName": "Gilda Display",
+      "fontSize": "68px",
+      "fontWeight": 400,
+      "fontStyle": "normal",
+      "lineHeight": "1.05em",
+      "textColor": "var(--token-2003c370-d053-4fe5-b458-18580f05fa4f)",
+      "tag": "h2",
+      "breakpoint": {
+        "default": {
+          "minWidth": "1200px",
+          "fontSize": "68px",
+          "lineHeight": "1.05em",
+          "paragraphSpacing": "40px"
+        },
+        "medium": {
+          "minWidth": "810px",
+          "fontSize": "54px",
+          "lineHeight": "1.05em",
+          "paragraphSpacing": "40px"
+        },
+        "small": {
+          "minWidth": "0px",
+          "fontSize": "40px",
+          "lineHeight": "1.05em",
+          "paragraphSpacing": "40px"
+        }
+      }
+    },
+    {
+      "id": "w02Gke25b",
+      "name": "Subheading",
+      "type": "TextStylePresetNode",
+      "fontName": "Gilda Display",
+      "fontSize": "30px",
+      "fontWeight": 400,
+      "fontStyle": "normal",
+      "lineHeight": "1.18em",
+      "textColor": "var(--token-2003c370-d053-4fe5-b458-18580f05fa4f)",
+      "tag": "h2",
+      "breakpoint": {
+        "default": {
+          "minWidth": "1200px",
+          "fontSize": "30px",
+          "lineHeight": "1.18em",
+          "paragraphSpacing": "40px"
+        },
+        "medium": {
+          "minWidth": "810px",
+          "fontSize": "28px",
+          "lineHeight": "1.18em",
+          "paragraphSpacing": "40px"
+        },
+        "small": {
+          "minWidth": "0px",
+          "fontSize": "25px",
+          "lineHeight": "1.18em",
+          "paragraphSpacing": "40px"
+        }
+      }
+    },
+    {
+      "id": "vt7zLJ1HE",
+      "name": "Lead",
+      "type": "TextStylePresetNode",
+      "fontName": "Gilda Display",
+      "fontSize": "28px",
+      "fontWeight": 400,
+      "fontStyle": "normal",
+      "lineHeight": "1.25em",
+      "textColor": "var(--token-2003c370-d053-4fe5-b458-18580f05fa4f)",
+      "breakpoint": {
+        "default": {
+          "minWidth": "1200px",
+          "fontSize": "28px",
+          "lineHeight": "1.25em",
+          "paragraphSpacing": "20px"
+        },
+        "medium": {
+          "minWidth": "810px",
+          "fontSize": "25px",
+          "lineHeight": "1.25em",
+          "paragraphSpacing": "20px"
+        },
+        "small": {
+          "minWidth": "0px",
+          "fontSize": "22px",
+          "lineHeight": "1.25em",
+          "paragraphSpacing": "20px"
+        }
+      }
+    },
+    {
+      "id": "Cba3iA5vX",
+      "name": "Body",
+      "type": "TextStylePresetNode",
+      "fontName": "Figtree",
+      "fontSize": "17px",
+      "fontWeight": 400,
+      "fontStyle": "normal",
+      "lineHeight": "1.55em",
+      "textColor": "var(--token-2003c370-d053-4fe5-b458-18580f05fa4f)",
+      "breakpoint": {
+        "default": {
+          "minWidth": "1200px",
+          "fontSize": "17px",
+          "lineHeight": "1.55em",
+          "paragraphSpacing": "20px"
+        },
+        "medium": {
+          "minWidth": "810px",
+          "fontSize": "17px",
+          "lineHeight": "1.55em",
+          "paragraphSpacing": "20px"
+        },
+        "small": {
+          "minWidth": "0px",
+          "fontSize": "17px",
+          "lineHeight": "1.55em",
+          "paragraphSpacing": "20px"
+        }
+      }
+    },
+    {
+      "id": "kS9ULSTOh",
+      "name": "Small",
+      "type": "TextStylePresetNode",
+      "fontName": "Figtree",
+      "fontSize": "14px",
+      "fontWeight": 400,
+      "fontStyle": "normal",
+      "lineHeight": "1.5em",
+      "textColor": "var(--token-2003c370-d053-4fe5-b458-18580f05fa4f)",
+      "breakpoint": {
+        "default": {
+          "minWidth": "1200px",
+          "fontSize": "14px",
+          "lineHeight": "1.5em",
+          "paragraphSpacing": "20px"
+        },
+        "medium": {
+          "minWidth": "810px",
+          "fontSize": "14px",
+          "lineHeight": "1.5em",
+          "paragraphSpacing": "20px"
+        },
+        "small": {
+          "minWidth": "0px",
+          "fontSize": "14px",
+          "lineHeight": "1.5em",
+          "paragraphSpacing": "20px"
+        }
+      }
+    },
+    {
+      "id": "VX42n4w1P",
+      "name": "Label",
+      "type": "TextStylePresetNode",
+      "fontName": "Figtree",
+      "fontSize": "13px",
+      "fontWeight": 600,
+      "fontStyle": "normal",
+      "lineHeight": "1.35em",
+      "letterSpacing": "0.1em",
+      "textColor": "var(--token-2003c370-d053-4fe5-b458-18580f05fa4f)",
+      "textTransform": "uppercase",
+      "breakpoint": {
+        "default": {
+          "minWidth": "1200px",
+          "fontSize": "13px",
+          "letterSpacing": "0.1em",
+          "lineHeight": "1.35em",
+          "paragraphSpacing": "20px"
+        },
+        "medium": {
+          "minWidth": "810px",
+          "fontSize": "13px",
+          "letterSpacing": "0.1em",
+          "lineHeight": "1.35em",
+          "paragraphSpacing": "20px"
+        },
+        "small": {
+          "minWidth": "0px",
+          "fontSize": "13px",
+          "letterSpacing": "0.1em",
+          "lineHeight": "1.35em",
+          "paragraphSpacing": "20px"
+        }
+      }
+    }
+  ],
+  "adoptedWebsiteStyles": [
+    "Heading",
+    "Body",
+    "Small",
+    "Label"
+  ],
+  "typographyCaution": "Display, Subheading and Lead are legacy available styles, not core styles observed in the current homepage. Preserve imported feature settings; do not copy them indiscriminately across fonts.",
+  "layout": {
+    "contentMaxWidth": 1104,
+    "breakpoints": {
+      "desktop": 1200,
+      "tablet": 810,
+      "phone": 390
+    },
+    "sectionPadding": {
+      "desktop": {
+        "vertical": 80,
+        "horizontal": 48
+      },
+      "tablet": {
+        "vertical": 64,
+        "horizontal": 32
+      },
+      "phone": {
+        "vertical": 48,
+        "horizontal": 24
+      }
+    },
+    "spacing": [
+      6,
+      12,
+      16,
+      24,
+      40,
+      48,
+      64,
+      80
+    ],
+    "imageRadius": 4,
+    "gallery": {
+      "columns": {
+        "desktop": 3,
+        "tablet": 3,
+        "phone": 2
+      },
+      "gap": "Read current gallery values; user-tunable.",
+      "imageFit": "cover"
+    }
+  },
+  "components": {
+    "newCanvas": [
+      {
+        "id": "JF3PWnCSd",
+        "name": "Rossi Photo & Caption",
+        "properties": [
+          "Photo (including alternative text)",
+          "Caption"
+        ],
+        "sizing": "Fill or fixed width; source specimen 363 × 405px, 16px internal padding, 340px image."
+      },
+      {
+        "id": "G63KtiB0T",
+        "name": "Rossi Editorial Block",
+        "properties": [
+          "Eyebrow",
+          "Heading",
+          "Body"
+        ],
+        "sizing": "Fill or fixed width; source specimen 640 × 400px, 16px internal padding and 24px content gap. Adjust height to content in page context."
+      }
+    ],
+    "existing": {
+      "canvas": [
+        {
+          "id": "auFO4nE03",
+          "displayName": "Hours (edit once)"
+        },
+        {
+          "id": "czZDKve3m",
+          "displayName": "Contact Details (edit once)"
+        },
+        {
+          "id": "QtXhSSJ46",
+          "displayName": "Send Enquiry Button"
+        },
+        {
+          "id": "JF3PWnCSd",
+          "displayName": "Rossi Photo & Caption"
+        },
+        {
+          "id": "G63KtiB0T",
+          "displayName": "Rossi Editorial Block"
+        }
+      ],
+      "code": {
+        "LunettaKit.tsx": [
+          {
+            "id": "codeFile/OmHVC46:BookPanel",
+            "displayName": "Book Panel",
+            "type": "component"
+          },
+          {
+            "id": "codeFile/OmHVC46:LunettaHeader",
+            "displayName": "Lunetta Header",
+            "type": "component"
+          },
+          {
+            "id": "codeFile/OmHVC46:BookButton",
+            "displayName": "Book Button",
+            "type": "component"
+          },
+          {
+            "id": "codeFile/OmHVC46:RestaurantSchema",
+            "displayName": "Restaurant Schema",
+            "type": "component"
+          },
+          {
+            "id": "codeFile/OmHVC46:CartaLunare",
+            "displayName": "La Carta Lunare",
+            "type": "component"
+          },
+          {
+            "id": "codeFile/OmHVC46:PageMoon",
+            "displayName": "Page Moon",
+            "type": "component"
+          },
+          {
+            "id": "codeFile/OmHVC46:WordReveal",
+            "displayName": "Word Reveal",
+            "type": "component"
+          },
+          {
+            "id": "codeFile/OmHVC46:GallerySource",
+            "displayName": "Gallery Source",
+            "type": "component"
+          },
+          {
+            "id": "codeFile/OmHVC46:PhoneBar",
+            "displayName": "Phone Bar",
+            "type": "component"
+          },
+          {
+            "id": "codeFile/OmHVC46:MoonGallery",
+            "displayName": "Moon Gallery",
+            "type": "component"
+          },
+          {
+            "id": "codeFile/OmHVC46:Moonset",
+            "displayName": "Moonset",
+            "type": "component"
+          },
+          {
+            "id": "codeFile/OmHVC46:MoonImage",
+            "displayName": "Moon Image",
+            "type": "component"
+          },
+          {
+            "id": "codeFile/OmHVC46:ProviderEmbed",
+            "displayName": "Provider Embed",
+            "type": "component"
+          },
+          {
+            "id": "codeFile/OmHVC46:MenuSource",
+            "displayName": "Menu Source",
+            "type": "component"
+          },
+          {
+            "id": "codeFile/OmHVC46:LastCall",
+            "displayName": "Last Call",
+            "type": "component"
+          },
+          {
+            "id": "codeFile/OmHVC46:DrawnMap",
+            "displayName": "Drawn Map",
+            "type": "component"
+          },
+          {
+            "id": "codeFile/OmHVC46:UnaSera",
+            "displayName": "Una Sera",
+            "type": "component"
+          },
+          {
+            "id": "codeFile/OmHVC46:Moonrise",
+            "displayName": "Moonrise",
+            "type": "component"
+          },
+          {
+            "id": "codeFile/OmHVC46:BookDrawer",
+            "displayName": "Book Drawer (booking settings)",
+            "type": "component"
+          }
+        ]
+      }
+    },
+    "controls": {
+      "JF3PWnCSd": {
+        "controls": {
+          "$control__rOIKUhtJQ": {
+            "type": "responsiveimage",
+            "defaultValue": "https://framerusercontent.com/images/wRJ7iaOubv3H71ZFYDp6UIFoJw.jpg",
+            "title": "photo"
+          },
+          "$control__rCmOwc2_v": {
+            "type": "string",
+            "defaultValue": "Ravioli",
+            "title": "caption"
+          },
+          "$control__variant": {
+            "type": "enum",
+            "options": [
+              "Variant 1"
+            ],
+            "id": "variant",
+            "title": "variant"
+          }
+        }
+      },
+      "G63KtiB0T": {
+        "controls": {
+          "$control__BdTyhpnwt": {
+            "type": "string",
+            "defaultValue": "AT OUR TABLE",
+            "title": "eyebrow"
+          },
+          "$control__FF3PQhs6A": {
+            "type": "string",
+            "defaultValue": "A little Italian. A lot of heart.",
+            "title": "heading"
+          },
+          "$control__r5Er1jsSU": {
+            "type": "string",
+            "defaultValue": "Pasta, family favorites and something for everyone. Warm, simple and unpretentious.",
+            "title": "body"
+          },
+          "$control__variant": {
+            "type": "enum",
+            "options": [
+              "Variant 1"
+            ],
+            "id": "variant",
+            "title": "variant"
+          }
+        }
+      },
+      "auFO4nE03": {
+        "controls": {
+          "$control__variant": {
+            "type": "enum",
+            "options": [
+              "Paper",
+              "Dark"
+            ],
+            "title": "variant"
+          }
+        }
+      },
+      "czZDKve3m": {
+        "controls": {
+          "$control__variant": {
+            "type": "enum",
+            "options": [
+              "Paper",
+              "Dark"
+            ],
+            "title": "variant"
+          }
+        }
+      },
+      "codeFile/OmHVC46:BookButton": {
+        "controls": {
+          "$control__label": {
+            "type": "string",
+            "defaultValue": "Book a table",
+            "title": "label"
+          },
+          "$control__look": {
+            "type": "enum",
+            "options": [
+              "",
+              "ivory",
+              "ghost"
+            ],
+            "defaultValue": "",
+            "title": "look"
+          },
+          "$control__fallback": {
+            "type": "string",
+            "defaultValue": "/reservations",
+            "title": "pageIfJSIsOff"
+          }
+        }
+      }
+    },
+    "template": {
+      "id": "TibyV98r1",
+      "name": "Site Layout",
+      "purpose": "Shared header, footer and mobile actions; do not duplicate per-page chrome."
+    }
+  },
+  "button": {
+    "source": "LunettaKit.tsx / BookButton",
+    "looks": [
+      "primary",
+      "ghost",
+      "ivory"
+    ],
+    "minHeight": 46,
+    "padding": "10px 22px",
+    "radius": 4,
+    "type": "Figtree 600 15.5px / 1.2",
+    "hover": "Existing curved Espresso reveal; Ghost inverts; Ivory reveals Parchment.",
+    "focus": "Visible 3px Olive outline, 3px offset.",
+    "caution": "Default behavior is restaurant-specific. ERP developer must supply real app events and proper native button semantics; do not wire ERP mutations to restaurant links."
+  },
+  "accessibility": {
+    "minimumTouchTarget": 44,
+    "focus": "Visible keyboard focus",
+    "motion": "Respect prefers-reduced-motion",
+    "images": "Meaningful alternative descriptions",
+    "erpRequirements": [
+      "Labels, errors and instructions must be programmatically associated.",
+      "Do not use color alone for operational status.",
+      "Test contrast for every new semantic color pair.",
+      "Use actual tables for tabular data; keyboard-accessible controls."
+    ]
+  },
+  "assets": [
+    {
+      "name": "home pasta photo",
+      "source": "data:framer/asset-reference,snGXAeMmdm8g8J6wAZRgNSuuk0.jpg?originalFilename=IMG_3712.jpg&width=1350&height=1800",
+      "description": "Penne pasta at Il Localetto Rossi"
+    },
+    {
+      "name": "home dessert photo",
+      "source": "data:framer/asset-reference,J1EywXB9Gjwccel2q1vaBREVUNY.jpg?originalFilename=IMG_3707.jpg&width=1352&height=1800",
+      "description": "Pistachio cheesecake"
+    },
+    {
+      "name": "Ravioli in mushroom cream sauce",
+      "source": "data:framer/asset-reference,wRJ7iaOubv3H71ZFYDp6UIFoJw.jpg?originalFilename=IMG_3702.jpg&width=1814&height=2048",
+      "description": "Ravioli in mushroom cream sauce"
+    },
+    {
+      "name": "Creamy pasta served in an oval dish",
+      "source": "data:framer/asset-reference,1WkjzOTSSGWFvjtYgZlubAEuP78.jpg?originalFilename=IMG_3710.jpg&width=1350&height=1800",
+      "description": "Creamy pasta served in an oval dish"
+    },
+    {
+      "name": "Crispy calamari with lemon and dipping sauces",
+      "source": "data:framer/asset-reference,pXA7ikF3W1zi7l6TxEnRIYxSt2k.jpg?originalFilename=IMG_3708.jpg&width=600&height=800",
+      "description": "Crispy calamari with lemon and dipping sauces"
+    },
+    {
+      "name": "Meatball sandwich with fries",
+      "source": "data:framer/asset-reference,DucMR6653npCoalGfYjKylEla4.jpg?originalFilename=IMG_3705.jpg&width=2048&height=1536",
+      "description": "Meatball sandwich with fries"
+    },
+    {
+      "name": "Savory cakes with toasted bread at a checkered table",
+      "source": "data:framer/asset-reference,UOJKphCPsd51h2OTCo6FDUtChqo.jpg?originalFilename=IMG_3706.jpg&width=1350&height=1800",
+      "description": "Savory cakes with toasted bread at a checkered table"
+    },
+    {
+      "name": "Layered dessert with yellow topping and a raspberry",
+      "source": "data:framer/asset-reference,9e7HnUm80Dn8IbeNQjWqfEud48.jpg?originalFilename=IMG_3703.jpg&width=2048&height=1736",
+      "description": "Layered dessert with yellow topping and a raspberry"
+    },
+    {
+      "name": "home catering photo",
+      "source": "data:framer/asset-reference,AZSGw6agUVXCA7udCCWxwnA8B4.jpg?originalFilename=IMG_3711.jpg&width=1350&height=1800",
+      "description": "Chicken marsala"
+    },
+    {
+      "name": "home exterior",
+      "source": "data:framer/asset-reference,RR6qHFi6guVEUqXb4uv9jyJ3wM.jpg?originalFilename=images.jpg&width=480&height=640",
+      "description": "Il Localetto Rossi exterior on Buena Vista Drive"
+    }
+  ],
+  "business": {
+    "name": "Il Localetto Rossi",
+    "address": "106 Buena Vista Dr SE, Albuquerque, NM 87106",
+    "phone": "505-355-5953",
+    "reservations": "Phone only",
+    "ordering": "https://order.toasttab.com/online/il-localetto-rossi-106-buena-vista-dr-south-east",
+    "hours": {
+      "Monday": "12–9 PM",
+      "Tuesday–Thursday and Sunday": "11 AM–9 PM",
+      "Friday–Saturday": "11 AM–10 PM"
+    }
+  },
+  "boundaries": {
+    "notBuilt": [
+      "ERP dashboard",
+      "data tables",
+      "sidebar navigation",
+      "ERP form system",
+      "semantic status palette",
+      "authentication",
+      "authorization",
+      "database schema",
+      "integrations"
+    ],
+    "websiteCaveats": [
+      "Catering form is currently hidden; no destination inbox configured.",
+      "Privacy and Terms retain template wording.",
+      "No liquor-license claim should be inferred from the historical review.",
+      "Do not infer allergen guarantees, current prices or inventory from photography."
+    ]
+  },
+  "sourceOfTruth": "Live shared Framer styles and components; CSS snapshot included separately for existing coded states. Preserve website and manual edits."
+}
