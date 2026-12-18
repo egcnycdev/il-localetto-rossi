@@ -135,9 +135,13 @@
 .ops-stat__label svg { width: 15px; height: 15px; color: var(--color-brass); }
 .ops-stat__value { font-size: 25px; font-weight: 600; letter-spacing: -0.02em; margin-top: 7px; font-variant-numeric: tabular-nums; }
 .ops-stat__meta { font-size: 12px; color: var(--ops-muted); margin-top: 3px; }
-.ops-stat__delta { font-weight: 600; }
-.ops-stat__delta--up { color: var(--ops-success-fg); }
-.ops-stat__delta--down { color: var(--ops-danger-fg); }
+.ops-stat__delta { font-weight: 700; }
+.ops-stat__delta--up { color: var(--ops-success); }
+.ops-stat__delta--down { color: var(--ops-danger); }
+
+/* Signed figures — positive green, negative red (numbers only; brand palette elsewhere) */
+.ops-pos { color: var(--ops-success); font-weight: 600; }
+.ops-neg { color: var(--ops-danger); font-weight: 600; }
 
 /* ---------- Tables ---------- */
 .ops-table-wrap { width: 100%; overflow-x: auto; }

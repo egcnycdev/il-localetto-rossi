@@ -1,6 +1,7 @@
 import { redirect } from "next/navigation";
 import { getCurrentUser } from "@/lib/ops/current-user";
 import { LoginForm } from "@/components/ops/LoginForm";
+import { OpsLogo } from "@/components/ops/OpsLogo";
 
 export default async function LoginPage({
   searchParams,
@@ -17,10 +18,10 @@ export default async function LoginPage({
     <div className="ops-root">
       <div className="ops-login">
         <div className="ops-login__card">
-          <div className="ops-login__brand">
-            <div className="ops-login__wordmark">Il Localetto Rossi</div>
+          <div className="ops-login__brand" style={{ display: "flex", justifyContent: "center" }}>
+            <OpsLogo tone="light" center />
           </div>
-          <div className="ops-login__sub">Operations Console</div>
+          <div className="ops-login__sub" style={{ marginTop: 14 }}>Operations Console</div>
           <LoginForm next={dest} />
         </div>
       </div>

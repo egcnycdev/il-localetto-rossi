@@ -6,6 +6,7 @@ import { useEffect } from "react";
 import { OPS_MODULES, ROLE_LABEL, type OpsModule } from "@/lib/ops/rbac";
 import type { Role } from "@/lib/ops/session";
 import { MODULE_ICON, LogoutIcon } from "./icons";
+import { OpsLogo } from "./OpsLogo";
 import { logoutAction } from "@/app/ops/actions";
 
 const GROUP_ORDER: OpsModule["group"][] = ["Operations", "Growth", "Back office"];
@@ -53,8 +54,8 @@ export function Sidebar({
       />
       <aside className="ops-sidebar" data-open={open ? "true" : "false"} aria-label="Primary">
         <div className="ops-sidebar__brand">
-          <div className="ops-sidebar__wordmark">Rossi</div>
-          <div className="ops-sidebar__sub">Operations Console</div>
+          <OpsLogo tone="dark" />
+          <div className="ops-sidebar__sub" style={{ marginTop: 10 }}>Operations Console</div>
         </div>
 
         <nav className="ops-nav" aria-label="Modules">

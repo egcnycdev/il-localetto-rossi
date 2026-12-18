@@ -6,20 +6,23 @@ export function StatCard({
   meta,
   delta,
   icon,
+  valueTone,
 }: {
   label: string;
   value: ReactNode;
   meta?: ReactNode;
   delta?: { value: string; direction: "up" | "down" };
   icon?: ReactNode;
+  valueTone?: "pos" | "neg";
 }) {
+  const toneClass = valueTone === "pos" ? " ops-pos" : valueTone === "neg" ? " ops-neg" : "";
   return (
     <div className="ops-stat">
       <div className="ops-stat__label">
         {icon}
         {label}
       </div>
-      <div className="ops-stat__value">{value}</div>
+      <div className={`ops-stat__value${toneClass}`}>{value}</div>
       {(meta || delta) && (
         <div className="ops-stat__meta">
           {delta && (

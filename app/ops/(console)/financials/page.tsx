@@ -36,7 +36,7 @@ export default async function FinancialsPage() {
       <StatGrid>
         <StatCard label="Revenue" value={money(PNL_REVENUE)} meta={PNL_MONTH} />
         <StatCard label="Total costs" value={money(totalCost)} meta={`${pct((totalCost / PNL_REVENUE) * 100, 0)} of revenue`} />
-        <StatCard label="Net income" value={money(PNL_NET)} />
+        <StatCard label="Net income" value={money(PNL_NET)} valueTone="pos" />
         <StatCard label="Net margin" value={pct(PNL_NET_MARGIN)} delta={{ value: "healthy", direction: "up" }} />
       </StatGrid>
 
@@ -47,7 +47,7 @@ export default async function FinancialsPage() {
             <tbody>
               <tr>
                 <th scope="row" style={{ fontWeight: 600 }}>Revenue</th>
-                <td className="ops-num" style={{ fontWeight: 600 }}>{money(PNL_REVENUE)}</td>
+                <td className="ops-num ops-pos">{money(PNL_REVENUE)}</td>
                 <td className="ops-num ops-cell-muted">100%</td>
               </tr>
               {PNL_LINES.map((l) => (
@@ -63,13 +63,13 @@ export default async function FinancialsPage() {
               {PNL_COSTS.map((c) => (
                 <tr key={c.label}>
                   <th scope="row" style={{ fontWeight: 400 }}>{c.label}</th>
-                  <td className="ops-num">({money(c.amount)})</td>
+                  <td className="ops-num ops-neg">({money(c.amount)})</td>
                   <td className="ops-num ops-cell-muted">{pct(c.pctOfRevenue, 0)}</td>
                 </tr>
               ))}
               <tr className="ops-pl__total">
                 <th scope="row">Net income</th>
-                <td className="ops-num">{money(PNL_NET)}</td>
+                <td className="ops-num ops-pos">{money(PNL_NET)}</td>
                 <td className="ops-num">{pct(PNL_NET_MARGIN, 0)}</td>
               </tr>
             </tbody>
