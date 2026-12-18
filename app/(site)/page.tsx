@@ -9,8 +9,8 @@ export default function HomePage() {
       <section className="section">
         <div className="container-rossi text-center">
           <p className="t-label">Il Localetto Rossi · Albuquerque</p>
-          <h1 className="t-display mx-auto mt-5 max-w-[16ch]">Good food. Good company.</h1>
-          <p className="t-lead mx-auto mt-6 max-w-[34ch]" style={{ color: "var(--color-soft)" }}>
+          <h1 className="t-heading mx-auto mt-5 max-w-[22ch]" style={{ fontSize: "clamp(40px, 7vw, 72px)" }}>Good food. Good company.</h1>
+          <p className="t-lead mx-auto mt-6 max-w-[34ch]" style={{ color: "var(--color-soft)", fontSize: "clamp(19px, 2.4vw, 24px)" }}>
             Generous Italian plates, a warm welcome, and a table for you. Right across from UNM.
           </p>
           <div className="mt-9 flex flex-wrap items-center justify-center gap-4">
