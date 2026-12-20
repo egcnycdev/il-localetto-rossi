@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Il Localetto Rossi: the digital side, run for you</title>
+<meta name="description" content="Pitch page for the owners of Il Localetto Rossi in Albuquerque: new website, OpenTable booking tied to Toast, automated guest marketing, an operations back office and a phased plan.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<style>
+@font-face{font-family:"Inter";font-weight:400;font-display:swap;src:url(/pitch/fonts/inter-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Inter";font-weight:500;font-display:swap;src:url(/pitch/fonts/inter-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Inter";font-weight:600;font-display:swap;src:url(/pitch/fonts/inter-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Inter";font-weight:700;font-display:swap;src:url(/pitch/fonts/inter-latin-700-normal.woff2) format("woff2")}
+</style>
+<style>
+:root{
+  --ivory:#F7F1E6;--parch:#EBE0CC;--esp:#2A1F18;--soft:#5C4E42;--olive:#4B5230;
+  --terra:#9A4426;--brass:#7C5E26;--rule:#D5C8B0;--green:#3E6B34;--gold:#E0B45C;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{background:var(--ivory);color:var(--esp);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;font-feature-settings:"cv11","ss01";overflow-x:hidden}
+img,video{max-width:100%;display:block}
+h1,h2,h3{font-family:inherit;font-weight:600;line-height:1.1;letter-spacing:-0.025em;margin:0}
+p{margin:0}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.wrap>*,.grid>*{min-width:0}
+section{padding:88px 0}
+section.alt{background:var(--parch)}
+section.dark{background:var(--esp);color:var(--ivory)}
+.kicker{color:var(--brass);font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;margin-bottom:14px}
+.dark .kicker{color:var(--gold)}
+h2{font-size:clamp(32px,5vw,52px);margin-bottom:16px}
+.lede{font-size:19px;color:var(--soft);max-width:640px}
+.dark .lede{color:#C9BAA4}
+.label{display:inline-block;font-size:13px;font-weight:600;color:var(--brass);background:var(--ivory);border:1px solid var(--rule);border-radius:999px;padding:3px 11px;white-space:nowrap}
+.alt .label{background:var(--ivory)}
+.dark .label{background:transparent;color:var(--gold);border-color:#5a4838}
+
+/* hero */
+.hero{padding:40px 0 72px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 0 48px;flex-wrap:wrap}
+.brand{font-size:20px;font-weight:600;letter-spacing:-0.01em}
+.brand .flag{display:flex;height:4px;width:150px;margin-top:4px}
+.brand .flag i{flex:1}
+.brand .flag i:nth-child(1){background:#2F7D3A}.brand .flag i:nth-child(2){background:#F4EFE6}.brand .flag i:nth-child(3){background:#C23B2E}
+.by{font-size:14px;color:var(--soft)}
+.hero .lede{margin-top:0;font-size:21px}
+.frame{margin-top:44px;border-radius:14px;overflow:hidden;border:1px solid var(--rule);background:#fff;box-shadow:0 30px 60px -30px rgba(42,31,24,.45)}
+.bar{display:flex;align-items:center;gap:7px;padding:10px 14px;background:var(--parch);border-bottom:1px solid var(--rule);font-size:13px;color:var(--soft)}
+.bar b{width:10px;height:10px;border-radius:50%;background:var(--rule);flex:none}
+.bar span{margin-left:10px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.vid{position:relative}
+.vid video{width:100%;aspect-ratio:16/9;object-fit:cover;background:var(--parch)}
+.pp{position:absolute;right:12px;bottom:12px;font:600 13px Inter,sans-serif;color:var(--ivory);background:rgba(42,31,24,.78);border:0;border-radius:999px;padding:7px 14px;cursor:pointer}
+.pp:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.cap{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:14px;font-size:14px;color:var(--soft)}
+
+.links{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;gap:8px;font:600 16px Inter,sans-serif;text-decoration:none;border-radius:999px;padding:13px 22px;border:1.5px solid var(--olive);transition:transform .15s}
+.btn.solid{background:var(--olive);color:var(--ivory)}
+.btn.line{background:transparent;color:var(--olive)}
+.btn:hover{transform:translateY(-1px)}
+.btn:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.links-note{margin-top:12px;font-size:14px;color:var(--soft)}
+.end{margin-top:72px;padding:36px;border-radius:14px;background:var(--esp);color:var(--ivory)}
+.end h2{font-size:clamp(28px,4vw,40px);color:var(--ivory)}
+.end p{color:#C9BAA4}
+.end .btn.solid{background:var(--gold);border-color:var(--gold);color:var(--esp)}
+.end .btn.line{border-color:var(--gold);color:var(--gold)}
+.end .links-note{color:#C9BAA4}
+@media (max-width:520px){.btn{width:100%;justify-content:center}.end{padding:26px 20px}}
+/* before / after */
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:40px}
+.col{background:var(--ivory);border:1px solid var(--rule);border-radius:14px;padding:28px}
+.col h3{font-size:28px;margin-bottom:14px}
+.col ul{list-style:none;margin:0;padding:0}
+.col li{padding:12px 0;border-top:1px solid var(--rule);display:flex;gap:12px}
+.col li:first-child{border-top:0}
+.mark{flex:none;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;font-size:13px;font-weight:600;margin-top:2px}
+.no{background:#F3DFD2;color:var(--terra)}
+.yes{background:#DDE6D4;color:var(--green)}
+.col.now{background:var(--esp);color:var(--ivory);border-color:var(--esp)}
+.col.now li{border-color:#4a3a2e}
+.col.now h3{color:var(--gold)}
+
+/* site */
+.site{display:grid;grid-template-columns:1fr 240px;gap:32px;align-items:end;margin-top:40px}
+.phone{border:10px solid var(--esp);border-radius:34px;overflow:hidden;background:var(--esp);box-shadow:0 30px 50px -28px rgba(42,31,24,.6)}
+.phone img{width:100%;height:auto}
+.points{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:36px}
+.points div{border-top:2px solid var(--esp);padding-top:14px}
+.points b{display:block;font-weight:600;font-size:19px;letter-spacing:-0.01em;margin-bottom:4px}
+.points p{color:var(--soft);font-size:15px}
+
+/* booking */
+.book{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:40px}
+.card{background:var(--ivory);border:1px solid var(--rule);border-radius:14px;padding:26px}
+.card h3{font-size:26px;margin-bottom:14px}
+.card ul{margin:0;padding-left:18px;color:var(--soft);font-size:15px}
+.card li{margin:4px 0}
+.fine{font-size:13px;color:var(--soft);margin-top:16px}
+.dark .fine{color:#C9BAA4}
+
+/* flow */
+.flow{display:grid;grid-template-columns:1fr 56px 1.15fr 56px 1fr;align-items:center;margin-top:48px}
+.stack{display:grid;gap:12px}
+.node{background:#33271F;border:1px solid #4f3f32;border-radius:12px;padding:14px 16px}
+.node b{display:block;font-weight:600;font-size:16px}
+.node span{font-size:13px;color:#C9BAA4}
+.node.core{background:var(--terra);border-color:var(--terra)}
+.node.core span{color:#F3DFD2}
+.link{font-size:12px;color:var(--gold);text-align:center;padding:2px 0}
+.pipe{position:relative;height:2px;background:#5a4838;margin:0 6px;overflow:hidden}
+.pipe::after{content:"";position:absolute;top:-3px;left:-12px;width:8px;height:8px;border-radius:50%;background:var(--gold);animation:run 1.8s linear infinite}
+.pipe.b::after{animation-delay:.9s}
+@keyframes run{to{left:100%}}
+.status{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:40px}
+.st{border:1px solid #4f3f32;border-radius:12px;padding:14px;font-size:14px}
+.st b{display:block;font-weight:600;margin-bottom:6px;color:var(--ivory)}
+.st em{font-style:normal;font-size:12px;font-weight:600;border-radius:999px;padding:2px 9px;display:inline-block}
+.ok{background:#2f3a24;color:#BFD6AE}
+.wait{background:#4a3a22;color:var(--gold)}
+
+/* month */
+.month{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:44px;counter-reset:s}
+.step{position:relative;padding-top:26px}
+.step::before{content:"";position:absolute;top:8px;left:0;right:-18px;height:2px;background:var(--rule)}
+.step:last-child::before{right:0}
+.step::after{content:"";position:absolute;top:2px;left:0;width:14px;height:14px;border-radius:50%;background:var(--terra)}
+.step h3{font-size:22px;margin-bottom:6px}
+.step p{font-size:15px;color:var(--soft)}
+.msgs{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:44px;align-items:start}
+.sms{background:var(--ivory);border:1px solid var(--rule);border-radius:18px;padding:18px}
+.sms .who{font-size:13px;color:var(--soft);margin-bottom:10px}
+.bubble{background:#fff;border:1px solid var(--rule);border-radius:16px 16px 16px 4px;padding:12px 14px;font-size:15px}
+.flows{background:var(--ivory);border:1px solid var(--rule);border-radius:14px;overflow:hidden}
+.flows .hd{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:14px 18px;border-bottom:1px solid var(--rule);font-weight:600;flex-wrap:wrap}
+.row{display:grid;grid-template-columns:1fr auto auto;gap:16px;padding:11px 18px;border-top:1px solid var(--rule);font-size:15px;align-items:center}
+.row:first-of-type{border-top:0}
+.row small{display:block;color:var(--soft);font-size:13px}
+.row .n{font-variant-numeric:tabular-nums;text-align:right;color:var(--soft);font-size:14px}
+.row .r{font-variant-numeric:tabular-nums;text-align:right;color:var(--green);font-weight:600;font-size:14px;min-width:84px}
+
+/* back office */
+.thumbs{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:18px}
+.thumbs figure{margin:0}
+.thumbs img{border-radius:8px;border:1px solid var(--rule);width:100%;height:auto}
+.thumbs figcaption{font-size:13px;color:var(--soft);margin-top:6px}
+
+/* plan */
+.plan{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px}
+.ph{border:1px solid var(--rule);border-radius:14px;padding:26px;background:var(--ivory)}
+.ph.main{background:var(--esp);color:var(--ivory);border-color:var(--esp)}
+.ph .when{font-size:14px;color:var(--brass);font-weight:600}
+.ph.main .when{color:var(--gold)}
+.ph h3{font-size:28px;margin:6px 0 10px}
+.ph p{font-size:15px;color:var(--soft)}
+.ph.main p{color:#C9BAA4}
+.next{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:40px}
+.next div{background:var(--ivory);border:1px solid var(--rule);border-radius:12px;padding:18px}
+.next b{display:block;font-weight:600;font-size:18px;letter-spacing:-0.01em;margin-bottom:4px}
+.next p{font-size:15px;color:var(--soft)}
+footer{padding:48px 0;font-size:14px;color:var(--soft);border-top:1px solid var(--rule)}
+
+.js .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.js .reveal.in{opacity:1;transform:none}
+
+@media (max-width:900px){
+  .status{grid-template-columns:1fr 1fr}
+  .thumbs{grid-template-columns:1fr 1fr}
+  .next,.month{grid-template-columns:1fr 1fr}
+  .step:nth-child(2)::before{right:0}
+}
+@media (max-width:760px){
+  section{padding:64px 0}
+  .ba,.book,.msgs,.plan,.points{grid-template-columns:1fr}
+  .site{grid-template-columns:1fr}
+  .phone{max-width:220px;margin:0 auto}
+  .flow{grid-template-columns:1fr}
+  .pipe{width:2px;height:28px;margin:6px auto}
+  .pipe::after{left:-3px;top:-12px;animation-name:down}
+  @keyframes down{to{top:100%}}
+}
+@media (max-width:520px){
+  .wrap{padding:0 18px}
+  .status,.thumbs,.next,.month{grid-template-columns:1fr}
+  .step::before{right:0}
+  .row{grid-template-columns:1fr auto}
+  .row .n{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  .pipe::after{animation:none;display:none}
+  .js .reveal{opacity:1;transform:none;transition:none}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="top">
+      <div class="brand">Il Localetto Rossi<div class="flag"><i></i><i></i><i></i></div></div>
+      <div class="by">Prepared for the owners · December 2026</div>
+    </div>
+    <p class="lede">A new website, online booking, guest marketing that runs itself, and one back office that ties it all to Toast. Here's what that looks like.</p>
+    <div class="links">
+      <a class="btn solid" href="/" target="_blank" rel="noopener">Open the website</a>
+      <a class="btn line" href="/ops" target="_blank" rel="noopener">Open the back office demo</a>
+    </div>
+    <p class="links-note">The back office demo logins are on its sign-in screen. Its figures are sample data.</p>
+    <div class="frame">
+      <div class="bar"><b></b><b></b><b></b><span>il-localetto-rossi.vercel.app</span></div>
+      <div class="vid">
+        <video src="/pitch/video/site-tour.mp4" poster="/pitch/img/site-poster.jpg" autoplay muted loop playsinline aria-label="Screen recording of the new website: home page, kitchen photos, menu, catering and reservations"></video>
+        <button class="pp" type="button">Pause</button>
+      </div>
+    </div>
+    <div class="cap"><span class="label">Working demo</span> The new site, built from the design in Framer.</div>
+  </div>
+</header>
+
+<section class="alt">
+  <div class="wrap reveal">
+    <p class="kicker">Where things stand</p>
+    <h2>Loved in the room. Hard to reach online.</h2>
+    <div class="ba">
+      <div class="col">
+        <h3>Today</h3>
+        <ul>
+          <li><span class="mark yes">✓</span><span>Toast pickup online, with no commission</span></li>
+          <li><span class="mark no">–</span><span>Reservations by phone only</span></li>
+          <li><span class="mark no">–</span><span>Catering by phone call</span></li>
+          <li><span class="mark no">–</span><span>Posts and follow-ups done by hand, when there's time</span></li>
+        </ul>
+      </div>
+      <div class="col now">
+        <h3>With us</h3>
+        <ul>
+          <li><span class="mark yes">✓</span><span>Book a table from Google, the site or the OpenTable app</span></li>
+          <li><span class="mark yes">✓</span><span>Catering requests come in from the site</span></li>
+          <li><span class="mark yes">✓</span><span>Thank-yous, win-backs and specials go out on their own</span></li>
+          <li><span class="mark yes">✓</span><span>One morning view of sales, bookings and stock</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap reveal">
+    <p class="kicker">The website</p>
+    <h2>Built to feel like the room.</h2>
+    <p class="lede">Real photos of the food, the menu as it is, hours and directions, and one tap to order pickup on Toast.</p>
+    <div class="site">
+      <div class="frame" style="margin-top:0">
+        <div class="bar"><b></b><b></b><b></b><span>Reservations page today</span></div>
+        <img src="/pitch/img/site-reservations.jpg" alt="The new site's reservations page, which today asks guests to call" width="960" height="600" loading="lazy">
+      </div>
+      <div class="phone"><img src="/pitch/img/site-mobile.jpg" alt="The new home page on a phone" width="486" height="980" loading="lazy"></div>
+    </div>
+    <div class="points">
+      <div><b>Phone first</b><p>Clean and quick on a phone, for students and staff right across the street.</p></div>
+      <div><b>Kept current</b><p>We update specials, hours and photos as part of the monthly service.</p></div>
+      <div><b>Ready for booking</b><p>The reservations page is where online booking plugs in next.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap reveal">
+    <p class="kicker">Online booking</p>
+    <h2>Two good ways to take tables online.</h2>
+    <p class="lede">You mentioned OpenTable. It brings new diners from its own app. Toast Tables keeps everything inside Toast. Either one fills the reservations page and the back office.</p>
+    <div class="book">
+      <div class="card">
+        <span class="label">Your pick so far</span>
+        <h3 style="margin-top:12px">OpenTable</h3>
+        <ul>
+          <li>Reaches diners who search OpenTable</li>
+          <li>Connects to Toast through Toast's own integration</li>
+          <li>Booking history feeds guest marketing</li>
+        </ul>
+      </div>
+      <div class="card">
+        <span class="label">Alternative</span>
+        <h3 style="margin-top:12px">Toast Tables</h3>
+        <ul>
+          <li>Same system as your registers and pickup</li>
+          <li>Google booking button</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="dark">
+  <div class="wrap reveal">
+    <p class="kicker">How it connects</p>
+    <h2>Three systems, one loop.</h2>
+    <p class="lede">Guests book on OpenTable. Toast rings up the check. The back office and guest messages learn from both, so the next visit is easier to earn.</p>
+    <div class="flow" role="img" aria-label="Diagram: guests book from the website, Google or the OpenTable app into OpenTable, which connects to Toast. Both feed guest messages and the back office.">
+      <div class="stack">
+        <div class="node"><b>Your website</b><span>Book, order, catering</span></div>
+        <div class="node"><b>Google</b><span>Reserve button on your listing</span></div>
+        <div class="node"><b>OpenTable app</b><span>New diners nearby</span></div>
+      </div>
+      <div class="pipe"></div>
+      <div class="stack">
+        <div class="node core"><b>OpenTable</b><span>Tables, guest notes, visit history</span></div>
+        <div class="link">Toast's OpenTable connection ↕</div>
+        <div class="node core"><b>Toast</b><span>Orders, checks, menu, labor</span></div>
+      </div>
+      <div class="pipe b"></div>
+      <div class="stack">
+        <div class="node"><b>Guest messages</b><span>Email and text flows (Klaviyo)</span></div>
+        <div class="node"><b>Back office</b><span>Sales, bookings, stock, team</span></div>
+        <div class="node"><b>Your accounting</b><span>For full profit and loss</span></div>
+      </div>
+    </div>
+    <div class="status">
+      <div class="st"><b>OpenTable ↔ Toast</b><em class="ok">Ready today</em></div>
+      <div class="st"><b>OpenTable → guest messages</b><em class="ok">Ready today</em></div>
+      <div class="st"><b>Toast → back office</b><em class="ok">Ready today</em><p class="fine" style="margin-top:6px">Read-only</p></div>
+      <div class="st"><b>OpenTable → back office</b><em class="wait">Needs OpenTable's approval</em></div>
+      <div class="st"><b>Full financials</b><em class="wait">Needs your accounting tool</em></div>
+    </div>
+    <p class="fine">Checked December 18, 2026 against Toast's and Klaviyo's own documentation. OpenTable's API is open to approved partners only.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap reveal">
+    <p class="kicker">One guest's month</p>
+    <h2>Marketing that runs between visits.</h2>
+    <div class="month">
+      <div class="step"><h3>Monday</h3><p>Maria books Friday for four from Google.</p></div>
+      <div class="step"><h3>Friday</h3><p>The host sees it's her third visit and any notes. Her check ties to the booking.</p></div>
+      <div class="step"><h3>Saturday</h3><p>A thank-you names the dish she ordered and asks for a review.</p></div>
+      <div class="step"><h3>Six weeks quiet</h3><p>A win-back with this week's special brings her back.</p></div>
+    </div>
+    <div class="msgs">
+      <div class="sms">
+        <div class="who">Saturday morning · text from Il Localetto Rossi</div>
+        <div class="bubble">Grazie for joining us last night, Maria! We hope the Chicken Marsala hit the spot. If you have a minute, a Google review means the world to a small kitchen.</div>
+        <p class="fine">Mockup. Wording is yours to approve.</p>
+      </div>
+      <div class="flows">
+        <div class="hd"><span>Automations running</span><span class="label">Sample numbers</span></div>
+        <div class="row"><div>Thank you and review ask<small>After every completed booking</small></div><span class="n">412 sent</span><span class="r">61 reviews</span></div>
+        <div class="row"><div>Missed-table rebook<small>After a no-show or cancel</small></div><span class="n">23 sent</span><span class="r">9 rebooked</span></div>
+        <div class="row"><div>Win-back<small>No visit in six weeks</small></div><span class="n">148 sent</span><span class="r">31 visits</span></div>
+        <div class="row"><div>Birthday invite<small>From OpenTable guest details</small></div><span class="n">37 sent</span><span class="r">12 visits</span></div>
+        <div class="row"><div>Catering reorder<small>60 days after an order</small></div><span class="n">18 sent</span><span class="r">4 orders</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap reveal">
+    <p class="kicker">The back office</p>
+    <h2>Every morning, one screen.</h2>
+    <p class="lede">Orders mirrored from Toast, bookings, catering, team, marketing, stock and food cost, in your colors.</p>
+    <div class="frame">
+      <div class="bar"><b></b><b></b><b></b><span>Operations console</span></div>
+      <div class="vid">
+        <video src="/pitch/video/ops-tour.mp4" poster="/pitch/img/ops-poster.jpg" autoplay muted loop playsinline preload="none" aria-label="Screen recording of the back office: dashboard, orders, reservations, catering, team, marketing, integrations and financials"></video>
+        <button class="pp" type="button">Pause</button>
+      </div>
+    </div>
+    <div class="cap"><span class="label">Sample data</span> Working demo. Every number is made up until it's connected to your Toast account.</div>
+    <div class="thumbs">
+      <figure><img src="/pitch/img/ops-dashboard.jpg" alt="Dashboard with today's sales, orders and low stock" width="960" height="600" loading="lazy"><figcaption>Today at a glance</figcaption></figure>
+      <figure><img src="/pitch/img/ops-reservations.jpg" alt="Reservations log with party size and notes" width="960" height="600" loading="lazy"><figcaption>Reservations</figcaption></figure>
+      <figure><img src="/pitch/img/ops-marketing.jpg" alt="Marketing results by channel" width="960" height="600" loading="lazy"><figcaption>Marketing</figcaption></figure>
+      <figure><img src="/pitch/img/ops-financials.jpg" alt="Profit and loss preview" width="960" height="600" loading="lazy"><figcaption>Financials preview</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap reveal">
+    <p class="kicker">The plan</p>
+    <h2>Start small, then grow it.</h2>
+    <div class="plan">
+      <div class="ph">
+        <div class="when">Phase 1 · Launch</div>
+        <h3>Site and setup</h3>
+        <p>The new site live, Google listing tuned, booking and catering requests set up.</p>
+      </div>
+      <div class="ph main">
+        <div class="when">Phase 2 · Operate</div>
+        <h3>Your digital operator</h3>
+        <p>Starts with a 3-month pilot, measured against the numbers we agree on. Review replies, weekly specials, guest flows, catering follow-ups, a monthly report.</p>
+      </div>
+      <div class="ph">
+        <div class="when">Phase 3 · Back office</div>
+        <h3>Run it on data</h3>
+        <p>The back office on your live Toast data, then stock, food cost and financials.</p>
+      </div>
+    </div>
+
+    <h2 style="margin-top:72px;font-size:clamp(28px,4vw,40px)">Next steps</h2>
+    <div class="next">
+      <div><b>Pick the start</b><p>Phase 1 plus the 3-month pilot.</p></div>
+      <div><b>Agree 2–3 numbers</b><p>Say, online bookings, reviews and catering orders.</p></div>
+      <div><b>Share access</b><p>Toast, Google listing, Instagram and the booking tool you choose.</p></div>
+      <div><b>Kick off</b><p>We set a launch date together.</p></div>
+    </div>
+
+    <div class="end">
+      <h2>Try it yourself</h2>
+      <p>Click around the new site, then sign in to the back office demo as an owner, a manager or staff.</p>
+      <div class="links">
+        <a class="btn solid" href="/" target="_blank" rel="noopener">Open the website</a>
+        <a class="btn line" href="/ops" target="_blank" rel="noopener">Open the back office demo</a>
+      </div>
+      <p class="links-note">The back office demo logins are on its sign-in screen. Its figures are sample data.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">Prepared for Il Localetto Rossi, 106 Buena Vista Dr SE, Albuquerque · Screens are from a working demo; back office figures are sample data.</div>
+</footer>
+
+<script>
+{
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll('.vid').forEach(box => {
+    const v = box.querySelector('video'), b = box.querySelector('.pp');
+    const set = () => { b.textContent = v.paused ? 'Play' : 'Pause'; };
+    if (reduce) { v.removeAttribute('autoplay'); v.pause(); }
+    b.addEventListener('click', () => { v.paused ? v.play() : v.pause(); });
+    v.addEventListener('play', set); v.addEventListener('pause', set); set();
+    if (!reduce && 'IntersectionObserver' in window) {
+      new IntersectionObserver(es => es.forEach(e => {
+        if (e.isIntersecting) { v.play().catch(() => {}); } else { v.pause(); }
+      }), { threshold: 0.25 }).observe(v);
+    }
+  });
+  document.documentElement.classList.add('js');
+  const rs = document.querySelectorAll('.reveal');
+  if (reduce || !('IntersectionObserver' in window)) { rs.forEach(r => r.classList.add('in')); }
+  else {
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: 0.12 });
+    rs.forEach(r => io.observe(r));
+  }
+}
+</script>
+</body>
+</html>
