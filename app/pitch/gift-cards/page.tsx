@@ -17,7 +17,7 @@ export default function GiftDemoPage() {
   return (
     <Shell>
       <div className="demo-bar">
-        <span><b>Demo.</b> No money is taken, and no card here has any value.</span>
+        <span><b>Demo.</b> No money, no value.</span>
         <Link href="/gift-cards">Real gift cards</Link>
       </div>
       <GiftDemo dishes={DISHES.map((name) => ({ name, price: find(name).price }))} />

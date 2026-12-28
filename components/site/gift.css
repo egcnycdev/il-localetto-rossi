@@ -131,11 +131,11 @@
 .gd-dlg.is-wallet { background: var(--ink); color: #fff; border-top-color: var(--ink); }
 .pass { background: var(--red); color: #fff; border-radius: 16px; overflow: hidden; box-shadow: 0 0 0 1px rgb(255 255 255 / .2); }
 .pass-top { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 14px 16px 12px; }
-.pass-top p:first-child { font: italic 400 23px/1 var(--sign); }
+.pass-top p:first-child { font: italic 400 21px/1 var(--sign); white-space: nowrap; }
 .pass-top p:last-child { text-align: right; font-size: 14px; line-height: 1.1; font-weight: 500; }
 .pass-top b { display: block; font: 400 25px/1.05 var(--disp); font-variant-numeric: lining-nums; }
 .pass-art { height: 128px; background: url("/images/cloth.svg") 50% 0 / 64px auto; display: grid; place-items: center; }
-.pass-art p { background: #fff; color: var(--red); padding: 9px 20px 13px; font: 400 46px/1 var(--disp); letter-spacing: -.02em; font-variant-numeric: lining-nums; }
+.pass-art p { background: #fff; color: var(--red); padding: 9px 20px 13px; font: 400 31px/1 var(--disp); letter-spacing: -.015em; }
 .pass-row { display: flex; justify-content: space-between; gap: 16px; padding: 14px 16px 16px; font-size: 14px; line-height: 1.25; }
 .pass-row b { display: block; font-size: 18px; font-weight: 500; overflow-wrap: anywhere; }
 .pass-code { margin: 0 auto 18px; width: 210px; background: #fff; color: var(--ink); border-radius: 8px; padding: 16px 14px 12px; text-align: center; font: 600 16px/1.2 var(--text); }

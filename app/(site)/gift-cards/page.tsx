@@ -26,7 +26,7 @@ export default function GiftCardsPage() {
       </section>
 
       <section className="gift-how wrap" aria-labelledby="how-h">
-        <h2 id="how-h" className="h-xl">Pick it, send it, save it.</h2>
+        <h2 id="how-h" className="h-xl"><span className="nb">Pick it,</span> <span className="nb">send it,</span> <span className="nb">save it.</span></h2>
         <ul>
           <li><strong>Pick</strong><span>$25, $50, $100 or $200, or any amount from $5 to $500.</span></li>
           <li><strong>Send</strong><span>By email or text, right away or on a date you choose, with your own note. Or send it to yourself first and hand it over in person.</span></li>
