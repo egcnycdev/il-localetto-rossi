@@ -2,7 +2,7 @@
 .gc { container-type: inline-size; aspect-ratio: 16 / 10; width: 100%; }
 .gc-in { position: relative; height: 100%; overflow: hidden; border-radius: 3.6cqw; color: #fff; background: var(--red); box-shadow: inset 0 0 0 .35cqw rgb(255 255 255 / .16), 0 3cqw 6cqw -2.4cqw rgb(35 5 7 / .62), 0 .5cqw 1.2cqw rgb(35 5 7 / .28); isolation: isolate; }
 .gc-face { position: absolute; inset: 0; z-index: 2; }
-.site .gc-name { position: absolute; left: 6cqw; top: 6.4cqw; font: italic 400 16.6cqw/.92 var(--sign); }
+.site .gc-name { position: absolute; left: 5.4cqw; top: 6cqw; font: italic 400 14.5cqw/.96 var(--sign); }
 .gc-name span { display: block; white-space: nowrap; }
 .gc-name span + span { margin-left: 8cqw; }
 .gc-foot { position: absolute; right: 5cqw; bottom: 4.6cqw; display: flex; align-items: center; gap: 3cqw; padding: 2.2cqw 4cqw 2.6cqw; background: #fff; color: var(--red); border-radius: 1.2cqw; }
@@ -11,10 +11,11 @@
 .gc-amt small { font-size: .58em; vertical-align: .42em; margin-right: .06em; }
 .gc-stamp { position: absolute; z-index: 3; left: 5.4cqw; bottom: 4.8cqw; padding: 1.5cqw 2.8cqw 1.8cqw; border: .5cqw solid currentColor; border-radius: 1cqw; background: var(--ink); color: #fff; font: 600 4cqw/1 var(--text); rotate: -3deg; }
 
+.gc-rosso .gc-in { border: 1.1cqw solid #fff; }
 .gc-rosso .gc-in::after { content: ""; position: absolute; inset: auto 0 0; height: 24cqw; background: url("/images/cloth.svg") 50% 0 / 16cqw auto; }
 .gc-tovaglia .gc-in { background: url("/images/cloth.svg") 50% 50% / 20cqw auto; }
 .gc-tovaglia .gc-face { inset: 11cqw 10cqw; background: #fff; color: var(--red); border-radius: 1.4cqw; box-shadow: 0 1.6cqw 4cqw -1cqw rgb(35 5 7 / .5); }
-.site .gc-tovaglia .gc-name { left: 5cqw; top: 5cqw; font-size: 13.4cqw; }
+.site .gc-tovaglia .gc-name { left: 4.6cqw; top: 5.4cqw; font-size: 11.6cqw; }
 .gc-tovaglia .gc-foot { right: 1cqw; bottom: 1cqw; }
 .gc-tovaglia .gc-stamp { left: 13.5cqw; bottom: 14cqw; }
 .gc-pasta .gc-in { background: var(--ink); }
@@ -35,7 +36,7 @@
 .gift-hero { position: relative; margin: 8px calc(var(--pad) * -1) 0; padding: 0 var(--pad) 40px; display: grid; justify-items: center; }
 .gift-hero::before { content: ""; position: absolute; inset: 42% 0 0; background: url("/images/cloth.svg") 50% 0 / 96px auto; }
 .gift-hero .gc { position: relative; width: min(100%, 560px); rotate: -4deg; }
-.gift-cap { position: relative; margin-top: 34px; padding: 10px 16px 11px; background: #fff; color: var(--ink); font-size: 16px; line-height: 1.35; max-width: 30em; }
+.gift-cap { position: relative; margin-top: 34px; padding: 10px 16px 11px; background: #fff; color: var(--ink); font-size: 16px; line-height: 1.35; max-width: 34em; }
 .gift-how { padding-block: clamp(72px, 9vw, 150px); display: grid; gap: 34px; }
 .gift-how .h-xl { color: var(--red); }
 .gift-how li { display: grid; gap: 4px; padding: 20px 0 22px; border-top: 1px solid rgb(34 9 11 / .22); font-size: clamp(19px, 1.5vw, 23px); line-height: 1.42; }
@@ -51,12 +52,12 @@
 @media (min-width: 900px) {
   .give { grid-template-columns: 1fr 1.1fr; align-items: center; gap: 7vw; padding-block: 120px; }
   .give-card { width: min(100%, 620px); }
-  .top-gift { min-height: min(100svh - var(--hdr), 860px); align-content: center; padding-bottom: 72px; }
+  .top-gift { min-height: min(100svh - var(--hdr), 860px); align-content: center; padding-bottom: 190px; }
   .site .top-gift { grid-template-columns: 1fr 1.08fr; align-items: center; gap: 4vw; }
-  .top-gift .top-side { align-self: center; gap: 28px; }
+  .top-gift .top-side { align-self: center; gap: 28px; position: relative; z-index: 1; }
   .top-gift .h-xxl { font-size: clamp(72px, 8.6vw, 156px); }
-  .gift-hero { position: static; margin: 0; padding: 0; justify-items: end; }
-  .gift-hero::before { inset: auto 0 0; height: 30%; background-size: 128px auto; }
+  .gift-hero { position: static; margin: 0 0 -140px; padding: 0; justify-items: end; }
+  .gift-hero::before { inset: auto 0 0; height: 160px; background-size: 128px auto; }
   .gift-hero .gc { width: min(100%, 760px); }
   .gift-how { grid-template-columns: 1fr 1.5fr; gap: 6vw; }
   .gift-how li { grid-template-columns: 6em 1fr; align-items: baseline; gap: 24px; padding-block: 26px 28px; }
