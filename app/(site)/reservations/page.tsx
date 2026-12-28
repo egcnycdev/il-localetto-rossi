@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 export default function ReservationsPage() {
   return (
     <section className="rsvp">
-      <h1 className="rsvp-h">We book the old-fashioned way.</h1>
+      <h1 className="rsvp-h">We book the <span className="nb">old-fashioned</span> way.</h1>
       <a className="rsvp-tel" href={BUSINESS.phoneHref} aria-label={`Call ${BUSINESS.phone}`}>{BUSINESS.phone}</a>
       <div className="rsvp-row">
         <div className="rsvp-copy">
