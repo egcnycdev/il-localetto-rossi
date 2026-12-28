@@ -2,5 +2,6 @@
 <style>body{margin:0;background:#777;display:flex;flex-wrap:wrap;gap:14px}iframe{border:0;flex:none;background:#fff}</style><body><script>
 const q=new URLSearchParams(location.search),w=q.get("w")||390,h=q.get("h")||844,b=q.get("click");
 const ps=(q.get("p")||"/").split(",");if(ps.some(p=>!p.startsWith("/")||p.startsWith("//")))throw 0;
+document.body.style.zoom=q.get("z")||1;
 setTimeout(()=>{for(const p of ps)for(const y of (q.get("y")||"0").split(",")){const f=document.createElement("iframe");f.src=p;f.style.cssText=`width:${w}px;height:${h}px`;f.onload=()=>setTimeout(()=>{const d=f.contentDocument;d.documentElement.style.cssText="scroll-behavior:auto;scrollbar-width:none";if(b)d.querySelector(b)?.click();f.contentWindow.scrollTo(0,+y)},400);document.body.append(f)}},2500)
 </script>
