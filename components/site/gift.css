@@ -20,7 +20,7 @@
 .gc-tovaglia .gc-stamp { left: 13.5cqw; bottom: 14cqw; }
 .gc-pasta .gc-in { background: var(--ink); }
 .gc-plate { position: absolute; z-index: 1; max-width: none; }
-.gc-pasta .gc-plate { width: 62cqw; height: auto; right: -13cqw; top: 13cqw; rotate: 14deg; }
+.gc-pasta .gc-plate { width: 54cqw; height: auto; right: -12cqw; top: 21.5cqw; rotate: 14deg; }
 .gc-dolce .gc-in { background: var(--pistachio); color: var(--ink); }
 .gc-dolce .gc-plate { width: 58cqw; height: auto; right: -8cqw; top: 17cqw; }
 
@@ -72,6 +72,7 @@
 .demo-bar a { border-bottom: 1.5px solid; white-space: nowrap; }
 .gd { padding-block: clamp(36px, 5vw, 76px) clamp(72px, 8vw, 130px); display: grid; gap: 34px; scroll-margin-top: 130px; }
 .gd-h { color: var(--red); }
+.gd h1:focus { outline: none; }
 .gd-lead { font-size: clamp(19px, 1.5vw, 23px); line-height: 1.42; max-width: 30em; }
 .gd-pre { display: grid; gap: 26px; align-content: start; }
 .gd-form { display: grid; gap: 30px; }
@@ -144,9 +145,9 @@
 /* Opening a present */
 .gd-open { min-height: 62svh; display: grid; justify-items: center; align-content: center; gap: 26px; text-align: center; }
 .gd-open .h-xl { color: var(--red); overflow-wrap: anywhere; max-width: 9em; }
-.env { position: relative; width: min(100%, 460px); aspect-ratio: 16 / 10.6; background: #fff; box-shadow: 0 26px 44px -20px rgb(35 5 7 / .55); overflow: hidden; border-radius: 4px; }
-.env::before { content: ""; position: absolute; inset: 0; background: url("/images/cloth.svg") 50% 0 / 80px auto; clip-path: polygon(0 0, 100% 0, 50% 60%); }
-.env::after { content: ""; position: absolute; inset: 0; border: 1px solid rgb(34 9 11 / .16); }
+.env { position: relative; width: min(100%, 460px); aspect-ratio: 16 / 10.6; background: #fff; box-shadow: 0 26px 44px -20px rgb(35 5 7 / .55), 0 0 0 1px rgb(34 9 11 / .14); overflow: hidden; border-radius: 4px; }
+.env::before { content: ""; position: absolute; inset: 0; background: var(--red); clip-path: polygon(0 0, 100% 0, 50% 62%); }
+.env::after { content: ""; position: absolute; inset: 0; background: url("/images/cloth.svg") 50% 0 / 80px auto; clip-path: polygon(2.6% 0, 97.4% 0, 50% 58.8%); }
 .env-seal { position: absolute; z-index: 2; left: 50%; top: 56%; translate: -50% -50%; width: 26%; aspect-ratio: 1; border-radius: 50%; background: var(--red); color: #fff; display: grid; place-items: center; font: italic 400 clamp(26px, 7vw, 38px)/1 var(--sign); box-shadow: 0 5px 12px -3px rgb(35 5 7 / .6); }
 @media (prefers-reduced-motion: no-preference) {
   .gd-deal { animation: deal .7s var(--ease) both; }

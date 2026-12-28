@@ -456,7 +456,10 @@ body:has(.site) { background: #c4161c; }
   .gal { padding-block: 40px 130px; }
 }
 @media (min-width: 1300px) { .gal { columns: 3; } }
-@media (max-width: 1180px) and (min-width: 900px) { .hdr-tel { display: none; } }
+.hdr-nav a { white-space: nowrap; }
+@media (max-width: 1420px) and (min-width: 900px) { .hdr-tel { display: none; } }
+/* Six pages don't fit beside the name here, so tablets and small laptops get the menu button. */
+@media (max-width: 1179px) and (min-width: 900px) { .hdr-nav { display: none; } .hdr-burger { display: grid; } }
 
 /* Laptops with a short window: keep the whole name clear of the card. */
 @media (min-width: 900px) and (max-height: 810px) {
