@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { GiftCard } from "@/components/site/GiftCard";
 import { HoursTable, OpenStatus } from "@/components/site/OpenStatus";
 import { Call, Go, MAPS, Order, Price } from "@/components/site/parts";
 import { Plate, type PlateName } from "@/components/site/Plate";
@@ -103,6 +104,15 @@ export default function HomePage() {
             <Go href="/catering" look="white">Build your order</Go>
           </div>
           <Plate name="gratin" className="crowd-plate" sizes="(max-width: 899px) 60vw, 34vw" />
+        </div>
+      </section>
+
+      <section className="give" aria-labelledby="give-h">
+        <div className="give-card" aria-hidden><GiftCard design="rosso" /></div>
+        <div className="give-copy">
+          <h2 id="give-h" className="h-xl">Give someone dinner.</h2>
+          <p>A Rossi gift card goes out by email or text, today or on the day it matters.</p>
+          <Go href="/gift-cards">Gift cards</Go>
         </div>
       </section>
 

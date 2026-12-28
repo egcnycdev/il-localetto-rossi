@@ -7,6 +7,7 @@ export const MENU = menu;
 export const NAV = [
   { label: "Menu", href: "/menus" },
   { label: "Catering", href: "/catering" },
+  { label: "Gift cards", href: "/gift-cards" },
   { label: "Our story", href: "/our-story" },
   { label: "Visit & hours", href: "/visit" },
 ] as const;

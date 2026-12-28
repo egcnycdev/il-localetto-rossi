@@ -3,7 +3,7 @@ import { BUSINESS } from "@/lib/site";
 import { HoursTable } from "./OpenStatus";
 
 const LINKS = [
-  ["Menu", "/menus"], ["Reservations", "/reservations"], ["Catering", "/catering"], ["Our story", "/our-story"],
+  ["Menu", "/menus"], ["Reservations", "/reservations"], ["Catering", "/catering"], ["Gift cards", "/gift-cards"], ["Our story", "/our-story"],
   ["Visit & hours", "/visit"], ["Gallery", "/gallery"], ["Privacy", "/privacy"], ["Terms", "/terms"],
 ];
 
