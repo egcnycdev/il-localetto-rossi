@@ -88,6 +88,8 @@ body:has(.site) { background: #c4161c; }
   @keyframes drop { from { clip-path: inset(0 0 100% 0); } to { clip-path: inset(0); } }
 }
 
+.edge { --sq: 96px; height: 96px; position: relative; z-index: 1; }
+
 /* Between pages: the red wall lifts, tablecloth last */
 .curtain { display: none; }
 @media (prefers-reduced-motion: no-preference) {

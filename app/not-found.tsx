@@ -16,6 +16,7 @@ export default function NotFound() {
         </div>
         <Plate name="calamari" className="top-plate" sizes="(max-width: 899px) 70vw, 40vw" priority decorative />
       </section>
+      <div className="cloth edge" aria-hidden />
     </Shell>
   );
 }
