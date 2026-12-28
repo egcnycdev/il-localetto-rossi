@@ -3,6 +3,7 @@ import Link from "next/link";
 import { HoursTable, OpenStatus } from "@/components/site/OpenStatus";
 import { Call, Go, MAPS, Order, Price } from "@/components/site/parts";
 import { Plate, type PlateName } from "@/components/site/Plate";
+import { Reviews } from "@/components/site/Reviews";
 import { find, lowest, price, SECTIONS, TRAYS } from "@/lib/menu";
 import { BUSINESS } from "@/lib/site";
 
@@ -91,6 +92,8 @@ export default function HomePage() {
         </ul>
         <div className="row-act"><Go href="/menus">Read the whole menu</Go><Order look="line" /></div>
       </section>
+
+      <Reviews />
 
       <section className="crowd">
         <div className="wrap">

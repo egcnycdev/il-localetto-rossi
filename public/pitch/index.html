@@ -103,6 +103,23 @@ h2{font-size:clamp(32px,5vw,52px);margin-bottom:16px}
 .fine{font-size:13px;color:var(--soft);margin-top:16px}
 .dark .fine{color:#DCC2C1}
 
+/* booking preview */
+.pv{display:grid;grid-template-columns:1fr 1.25fr;margin-top:40px;border-radius:14px;overflow:hidden;box-shadow:0 30px 60px -30px rgba(34,9,11,.45)}
+.pv-l{background:var(--olive);color:#fff;padding:32px 30px;display:grid;gap:14px;align-content:space-between}
+.pv-l h3{font-size:clamp(28px,3.4vw,42px);line-height:1.05}
+.pv-tag{justify-self:start;background:#fff;color:var(--terra);font-size:14px;font-weight:600;border-radius:999px;padding:5px 14px}
+.pv-r{background:#fff;padding:28px 30px 30px;display:grid;gap:18px}
+.pv fieldset{border:0;margin:0;padding:0;min-width:0}
+.pv legend{padding:0;font-size:14px;font-weight:600;margin-bottom:8px}
+.pv-o{display:flex;flex-wrap:wrap;gap:8px}
+.pv-o label{position:relative;cursor:pointer}
+.pv-o input{position:absolute;inset:0;opacity:0;margin:0;cursor:pointer}
+.pv-o span{display:block;min-width:46px;text-align:center;border:1.5px solid var(--rule);border-radius:999px;padding:9px 15px;font-size:15px;font-weight:500}
+.pv-o input:checked+span{background:var(--esp);border-color:var(--esp);color:#fff}
+.pv-o input:focus-visible+span{outline:3px solid var(--gold);outline-offset:2px}
+.pv-out{border-top:1px solid var(--rule);padding-top:16px;font-size:15px;color:var(--soft)}
+.pv-out b{display:block;font-size:20px;font-weight:600;color:var(--esp);letter-spacing:-.01em}
+
 /* flow */
 .flow{display:grid;grid-template-columns:1fr 56px 1.15fr 56px 1fr;align-items:center;margin-top:48px}
 .stack{display:grid;gap:12px}
@@ -175,7 +192,7 @@ footer{padding:48px 0;font-size:14px;color:var(--soft);border-top:1px solid var(
 }
 @media (max-width:760px){
   section{padding:64px 0}
-  .ba,.book,.msgs,.plan,.points{grid-template-columns:1fr}
+  .ba,.book,.pv,.msgs,.plan,.points{grid-template-columns:1fr}
   .site{grid-template-columns:1fr}
   .phone{max-width:220px;margin:0 auto}
   .flow{grid-template-columns:1fr}
@@ -252,7 +269,7 @@ footer{padding:48px 0;font-size:14px;color:var(--soft);border-top:1px solid var(
   <div class="wrap reveal">
     <p class="kicker">The website</p>
     <h2>Built to feel like the room.</h2>
-    <p class="lede">Your red walls, your checkered cloths and your own plates. The menu as it is, hours and directions, and one tap to order pickup on Toast.</p>
+    <p class="lede">Your red walls, your checkered cloths and your own plates. The menu as it is, hours and directions, and one tap to order pickup on Toast. Your Google reviews are on the home page too: 4.7 from 752 as of December 28.</p>
     <div class="site">
       <div class="frame" style="margin-top:0">
         <div class="bar"><b></b><b></b><b></b><span>Reservations page today</span></div>
@@ -273,6 +290,25 @@ footer{padding:48px 0;font-size:14px;color:var(--soft);border-top:1px solid var(
     <p class="kicker">Online booking</p>
     <h2>Two good ways to take tables online.</h2>
     <p class="lede">You mentioned OpenTable. It brings new diners from its own app. Toast Tables keeps everything inside Toast. Either one fills the reservations page and the back office.</p>
+    <div class="pv">
+      <div class="pv-l">
+        <span class="pv-tag">Preview only. Not connected.</span>
+        <h3>How booking would look on your site.</h3>
+        <p>Try it. It can't book or hold a table, and it isn't on the public site. Today guests call, and that stays until you choose.</p>
+      </div>
+      <form class="pv-r" id="pv">
+        <fieldset><legend>Party</legend><div class="pv-o">
+          <label><input type="radio" name="n" value="2" checked><span>2</span></label><label><input type="radio" name="n" value="3"><span>3</span></label><label><input type="radio" name="n" value="4"><span>4</span></label><label><input type="radio" name="n" value="5"><span>5</span></label><label><input type="radio" name="n" value="6"><span>6</span></label>
+        </div></fieldset>
+        <fieldset><legend>Day</legend><div class="pv-o">
+          <label><input type="radio" name="d" value="Thursday"><span>Thu</span></label><label><input type="radio" name="d" value="Friday" checked><span>Fri</span></label><label><input type="radio" name="d" value="Saturday"><span>Sat</span></label><label><input type="radio" name="d" value="Sunday"><span>Sun</span></label>
+        </div></fieldset>
+        <fieldset><legend>Time (sample times)</legend><div class="pv-o">
+          <label><input type="radio" name="t" value="5:30 PM"><span>5:30</span></label><label><input type="radio" name="t" value="6:15 PM"><span>6:15</span></label><label><input type="radio" name="t" value="7:00 PM" checked><span>7:00</span></label><label><input type="radio" name="t" value="7:45 PM"><span>7:45</span></label>
+        </div></fieldset>
+        <p class="pv-out" aria-live="polite"><b id="pv-say">Table for 2, Friday at 7:00 PM</b>Sample only. No table is booked. The real version is OpenTable's own booking box, once the restaurant has an OpenTable account.</p>
+      </form>
+    </div>
     <div class="book">
       <div class="card">
         <span class="label">Your pick so far</span>
@@ -441,6 +477,9 @@ footer{padding:48px 0;font-size:14px;color:var(--soft);border-top:1px solid var(
       }), { threshold: 0.25 }).observe(v);
     }
   });
+  const pv = document.getElementById('pv');
+  pv.addEventListener('submit', e => e.preventDefault());
+  pv.addEventListener('change', () => { document.getElementById('pv-say').textContent = `Table for ${pv.n.value}, ${pv.d.value} at ${pv.t.value}`; });
   document.documentElement.classList.add('js');
   const rs = document.querySelectorAll('.reveal');
   if (reduce || !('IntersectionObserver' in window)) { rs.forEach(r => r.classList.add('in')); }

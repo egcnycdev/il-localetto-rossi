@@ -1,0 +1,11 @@
+{
+  "rating": 4.7,
+  "count": 752,
+  "readOn": "December 28, 2026",
+  "reviews": [
+    { "name": "Daniela Azul", "when": "September 2026", "stars": 5, "text": "Everything was 10/10! So flavorful, so complex." },
+    { "name": "Anna Stovall", "when": "December 2026", "stars": 5, "text": "Don’t miss this little Italian (mostly pasta) hole-in-the-wall! The food is savory & intentional!" },
+    { "name": "Kimberly", "when": "December 2026", "stars": 5, "text": "The food is delicious! The staff are so nice and welcoming." }
+  ],
+  "_source": "Word-for-word excerpts from the restaurant's public Google Maps listing. Never edit a quote or add one that is not on the listing. Months are worked out from Google's 'weeks ago' and 'months ago'."
+}

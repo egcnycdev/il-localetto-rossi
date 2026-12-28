@@ -4,7 +4,7 @@ import { BUSINESS } from "@/lib/site";
 
 export const MAPS = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
   "Il Localetto Rossi, 106 Buena Vista Dr SE, Albuquerque, NM 87106",
-)}`;
+)}&query_place_id=ChIJQzL8XAALIocRC3_03dUzLxw`;
 
 export function Go({ href, look = "red", children }: { href: string; look?: "red" | "white" | "line"; children: ReactNode }) {
   const c = `btn-r btn-${look}`;
