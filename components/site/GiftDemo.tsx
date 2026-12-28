@@ -55,7 +55,10 @@ export function GiftDemo({ dishes }: { dishes: Dish[] }) {
 
   const go = useCallback((v: View) => {
     setView(v);
-    requestAnimationFrame(() => top.current?.scrollIntoView({ block: "start" }));
+    requestAnimationFrame(() => {
+      top.current?.scrollIntoView({ block: "start" });
+      top.current?.querySelector("h1")?.focus({ preventScroll: true });
+    });
   }, []);
 
   useEffect(() => {
@@ -103,7 +106,7 @@ export function GiftDemo({ dishes }: { dishes: Dish[] }) {
     return (
       <section ref={top} className="gd wrap">
         <div className="gd-open">
-          <h1 className="h-xl">{card.to ? `${card.to}, dinner’s` : "Dinner’s"} on {card.from || "a friend"}.</h1>
+          <h1 tabIndex={-1} className="h-xl">{card.to ? `${card.to}, dinner’s` : "Dinner’s"} on {card.from || "a friend"}.</h1>
           <div className="env gd-deal" aria-hidden><span className="env-seal">Rossi</span></div>
           <button type="button" className="btn-r btn-red" onClick={() => go("theirs")}>Open your card</button>
           <p className="fine">This is what they see when they open the link. Sample card, no value.</p>
@@ -118,7 +121,7 @@ export function GiftDemo({ dishes }: { dishes: Dish[] }) {
     return (
       <section ref={top} className="gd wrap">
         <div className="gd-head">
-          <h1 className="h-xl gd-h">{gone ? `It’s ${card.to ? `${card.to}’s` : "theirs"} now.` : view === "theirs" ? "Dinner’s waiting." : "Your card is ready."}</h1>
+          <h1 tabIndex={-1} className="h-xl gd-h">{gone ? `It’s ${card.to ? `${card.to}’s` : "theirs"} now.` : view === "theirs" ? "Dinner’s waiting." : "Your card is ready."}</h1>
           <p className="gd-lead">
             {gone
               ? "You still see what you gave. The card itself, its number and what’s left on it belong to the person you sent it to."
@@ -204,7 +207,7 @@ export function GiftDemo({ dishes }: { dishes: Dish[] }) {
   return (
     <section ref={top} className="gd wrap">
       <div className="gd-head">
-        <h1 className="h-xl gd-h">Make it a present.</h1>
+        <h1 tabIndex={-1} className="h-xl gd-h">Make it a present.</h1>
         <p className="gd-lead">Pick an amount and a look, then write them a note. Made-up names are fine.</p>
       </div>
       <div className="gd-pre">
