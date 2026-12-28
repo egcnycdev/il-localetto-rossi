@@ -88,6 +88,13 @@ body:has(.site) { background: #c4161c; }
   @keyframes drop { from { clip-path: inset(0 0 100% 0); } to { clip-path: inset(0); } }
 }
 
+/* Between pages: the red wall lifts, tablecloth last */
+.curtain { display: none; }
+@media (prefers-reduced-motion: no-preference) {
+  .curtain { display: block; position: fixed; inset: 0; z-index: 30; pointer-events: none; background: url("/images/cloth.svg") 50% 100% / 96px auto repeat-x, var(--red); translate: 0 -101%; visibility: hidden; animation: lift .62s cubic-bezier(.7, 0, .2, 1); }
+  @keyframes lift { from { translate: 0; visibility: visible; } to { translate: 0 -101%; visibility: visible; } }
+}
+
 /* Phone bar */
 .bar { position: fixed; inset: auto 0 0; z-index: 39; display: grid; grid-template-columns: 1fr 1fr 1.7fr; background: var(--ink); color: #fff; padding-bottom: env(safe-area-inset-bottom); }
 .bar a { min-height: 60px; display: grid; place-items: center; font-weight: 500; font-size: 17px; }
@@ -172,6 +179,7 @@ body:has(.site) { background: #c4161c; }
 .index li:last-child a { border-bottom: 1px solid rgb(34 9 11 / .22); }
 .index-name { font-size: clamp(30px, 3.9vw, 60px); line-height: 1; letter-spacing: -.03em; }
 .index-meta { white-space: nowrap; }
+.round { display: none; }
 @media (hover: hover) { .index li a:hover { color: var(--red); padding-left: 18px; } .index li a:hover .index-name { font-style: italic; } }
 
 /* Catering strip */
@@ -356,7 +364,13 @@ body:has(.site) { background: #c4161c; }
   .c-photo .course-name { font-size: clamp(54px, 6.7vw, 120px); }
 
   .index { grid-template-columns: 1fr 1.5fr; column-gap: 6vw; }
-  .index .h-xl { position: sticky; top: calc(var(--hdr) + 32px); align-self: start; }
+  .index-side { position: sticky; top: calc(var(--hdr) + 32px); align-self: start; display: grid; gap: clamp(28px, 3vw, 48px); }
+  .round { --sq: 88px; display: grid; place-items: center; width: min(100%, 52svh); aspect-ratio: 1; border-radius: 50%; box-shadow: 0 26px 50px -22px rgb(35 5 7 / .55); }
+  .round .plate { grid-area: 1/1; width: 70%; opacity: 0; scale: 1.16; rotate: -22deg; transition: opacity .2s, scale .45s var(--ease), rotate .45s var(--ease); }
+  .index:not(:has(li:is([data-s=appetizers], [data-s=classics], [data-s=dolci]) a:is(:hover, :focus-visible))) .round-mains,
+  .index:has([data-s=appetizers] a:is(:hover, :focus-visible)) .round-appetizers,
+  .index:has([data-s=classics] a:is(:hover, :focus-visible)) .round-classics,
+  .index:has([data-s=dolci] a:is(:hover, :focus-visible)) .round-dolci { opacity: 1; scale: 1; rotate: 0deg; }
   .index .row-act { grid-column: 2; }
 
   .crowd .wrap { grid-template-columns: 1.3fr 1fr; padding-block: 110px; min-height: 560px; align-content: center; }
@@ -389,7 +403,8 @@ body:has(.site) { background: #c4161c; }
   .msec > header { margin-bottom: 36px; }
   .msec:not(.msec-compact) ul { display: grid; grid-template-columns: 1fr 1fr; column-gap: 64px; }
   .msec-strip { position: static; height: auto; margin: 0; overflow: visible; background: none; }
-  .msec-strip .msec-plate { left: auto; right: -30px; top: 6px; width: 250px; translate: none; }
+  .msec-strip .msec-plate { left: auto; right: -30px; top: 30px; width: 250px; translate: none; }
+  .msec:has(.msec-strip) > header { min-height: 222px; align-content: end; padding-right: 240px; }
   .msec-photo { aspect-ratio: 21/9; margin-inline: 0; }
   .dish h3 { font-size: 25px; } .dish .price { font-size: 24px; }
 

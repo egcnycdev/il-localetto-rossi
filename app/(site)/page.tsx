@@ -13,6 +13,9 @@ const COURSES: { dish: string; plate: PlateName; course: string; look: string; i
   { dish: "Chicken Marsala", plate: "marsala", course: "The main event", look: "c-cloth cloth", id: "mains" },
 ];
 
+/** What lands on the round table when you point at a part of the menu. */
+const ON_TABLE: Record<string, PlateName> = { appetizers: "calamari", classics: "ravioli", mains: "marsala", dolci: "limone" };
+
 export default function HomePage() {
   const cake = find("Pistachio Cheesecake");
   const pastaTrays = TRAYS.find((t) => t.name.includes("Pasta"));
@@ -68,10 +71,17 @@ export default function HomePage() {
       </div>
 
       <section className="index wrap" aria-labelledby="index-h">
-        <h2 id="index-h" className="h-xl">The menu</h2>
+        <div className="index-side">
+          <h2 id="index-h" className="h-xl">The menu</h2>
+          <div className="round cloth" aria-hidden>
+            {Object.entries(ON_TABLE).map(([id, plate]) => (
+              <Plate key={id} name={plate} className={`round-${id}`} sizes="26vw" decorative />
+            ))}
+          </div>
+        </div>
         <ul>
           {SECTIONS.filter((s) => !["add", "lunch"].includes(s.id)).map((s) => (
-            <li key={s.id}>
+            <li key={s.id} data-s={s.id}>
               <Link href={`/menus#${s.id}`}>
                 <span className="index-name">{s.title}</span>
                 <span className="index-meta">from ${price(lowest(s))}</span>
