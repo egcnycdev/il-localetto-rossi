@@ -157,7 +157,7 @@ body:has(.site) { background: #c4161c; }
 .course-plate { width: min(92vw, 560px); justify-self: center; }
 .course-copy { position: relative; z-index: 2; display: grid; gap: 16px; justify-items: start; }
 .course-when { font: italic 500 clamp(24px, 2.2vw, 34px)/1 var(--disp); }
-.course-name { font-size: clamp(58px, 9vw, 158px); line-height: .86; letter-spacing: -.045em; }
+.course-name { font-size: clamp(58px, 9vw, 158px); line-height: .94; letter-spacing: -.045em; }
 .course-desc { max-width: 27em; font-size: clamp(18px, 1.45vw, 22px); line-height: 1.42; }
 .course-foot { display: flex; align-items: baseline; gap: 28px; margin-top: 6px; }
 .course-foot .price { font: 500 clamp(40px, 3.6vw, 60px)/1 var(--disp); letter-spacing: -.02em; font-variation-settings: "opsz" 13; }
@@ -390,7 +390,7 @@ body:has(.site) { background: #c4161c; }
   .top { padding-block: 56px 88px; }
   .top:has(.top-side) { grid-template-columns: 1.7fr 1fr; align-items: end; gap: 5vw; }
   .top-plates { min-height: 640px; align-content: end; }
-  .top-plates .h-xxl { grid-column: 1 / -1; max-width: 7em; position: relative; z-index: 2; }
+  .top-plates .h-xxl { grid-column: 1 / -1; max-width: 7em; line-height: .97; position: relative; z-index: 2; }
   .top-plates .top-side { position: relative; z-index: 2; grid-column: 1; }
   .top-plate { position: absolute; right: -3vw; bottom: -18vw; margin: 0; width: min(38vw, 620px); }
   .top-story { padding-bottom: 22vw; }
