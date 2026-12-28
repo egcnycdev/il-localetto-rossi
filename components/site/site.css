@@ -214,8 +214,9 @@ body:has(.site) { background: #c4161c; }
 .msec { position: relative; padding-top: 72px; }
 .msec > header { display: grid; gap: 8px; margin-bottom: 26px; }
 .msec h2 { font-size: clamp(50px, 6vw, 100px); line-height: .92; letter-spacing: -.04em; color: var(--red); max-width: 9em; }
-.msec-plate { width: 46vw; max-width: 340px; margin: 0 -14vw 8px auto; }
-.msec-photo { position: relative; aspect-ratio: 4/3; margin-bottom: 26px; }
+.msec-strip { --sq: 96px; position: relative; height: 56vw; max-height: 380px; margin: 0 calc(var(--pad) * -1) 44px; overflow: hidden; }
+.msec-strip .msec-plate { position: absolute; left: 50%; top: 50%; width: min(86vw, 560px); translate: -50% -50%; }
+.msec-photo { position: relative; aspect-ratio: 4/3; margin: 0 calc(var(--pad) * -1) 26px; }
 .msec-photo img { object-fit: cover; object-position: 50% 38%; }
 .msec li { padding: 15px 0; }
 .dish { display: flex; align-items: baseline; gap: 10px; }
@@ -377,8 +378,9 @@ body:has(.site) { background: #c4161c; }
   .msec:first-child { padding-top: 56px; }
   .msec > header { margin-bottom: 36px; }
   .msec:not(.msec-compact) ul { display: grid; grid-template-columns: 1fr 1fr; column-gap: 64px; }
-  .msec-plate { position: absolute; right: -30px; top: 6px; width: 250px; margin: 0; }
-  .msec-photo { aspect-ratio: 21/9; }
+  .msec-strip { position: static; height: auto; margin: 0; overflow: visible; background: none; }
+  .msec-strip .msec-plate { left: auto; right: -30px; top: 6px; width: 250px; translate: none; }
+  .msec-photo { aspect-ratio: 21/9; margin-inline: 0; }
   .dish h3 { font-size: 25px; } .dish .price { font-size: 24px; }
 
   .trays { grid-template-columns: 1.5fr 1fr; gap: 7vw; }

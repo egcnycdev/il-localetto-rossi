@@ -28,11 +28,13 @@ export default function MenusPage() {
         <div className="menu-body">
           {SECTIONS.map((s) => (
             <section key={s.id} id={s.id} className={`msec ${s.compact ? "msec-compact" : ""}`} aria-labelledby={`${s.id}-h`}>
+              {BESIDE[s.id] && (
+                <div className="msec-strip cloth"><Plate name={BESIDE[s.id]} className="msec-plate" sizes="(max-width: 899px) 90vw, 24vw" /></div>
+              )}
               <header>
                 <h2 id={`${s.id}-h`}>{s.title}</h2>
                 {s.note && <p>{s.note}</p>}
               </header>
-              {BESIDE[s.id] && <Plate name={BESIDE[s.id]} className="msec-plate" sizes="(max-width: 899px) 50vw, 24vw" />}
               {s.id === "dolci" && (
                 <div className="msec-photo"><Image src="/images/pistachio-cheesecake.jpg" alt="Pistachio cheesecake" fill sizes="(max-width: 899px) 90vw, 50vw" /></div>
               )}
