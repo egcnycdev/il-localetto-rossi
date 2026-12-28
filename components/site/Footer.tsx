@@ -1,6 +1,11 @@
 import Link from "next/link";
-import { BUSINESS, FOOTER_EXPLORE, FOOTER_MORE } from "@/lib/site";
+import { BUSINESS } from "@/lib/site";
 import { HoursTable } from "./OpenStatus";
+
+const LINKS = [
+  ["Menu", "/menus"], ["Reservations", "/reservations"], ["Catering", "/catering"], ["Our story", "/our-story"],
+  ["Visit & hours", "/visit"], ["Gallery", "/gallery"], ["Privacy", "/privacy"], ["Terms", "/terms"],
+];
 
 export function Footer() {
   return (
@@ -14,8 +19,8 @@ export function Footer() {
         <HoursTable />
         <nav aria-label="Footer">
           <ul>
-            {[...FOOTER_EXPLORE, ...FOOTER_MORE].map((l) => (
-              <li key={l.href}><Link href={l.href}>{l.label}</Link></li>
+            {LINKS.map(([label, href]) => (
+              <li key={href}><Link href={href}>{label}</Link></li>
             ))}
           </ul>
         </nav>

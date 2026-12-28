@@ -32,6 +32,8 @@ function Wordmark({ onClick }: { onClick?: () => void }) {
   );
 }
 
+const PAGES = [...NAV, { label: "Reservations", href: "/reservations" }];
+
 export function Header() {
   const path = usePathname();
   const ref = useRef<HTMLDialogElement>(null);
@@ -42,7 +44,7 @@ export function Header() {
     <header className="hdr">
       <Wordmark />
       <nav className="hdr-nav" aria-label="Primary">
-        {NAV.map((n) => (
+        {PAGES.map((n) => (
           <Link key={n.href} href={n.href} aria-current={path === n.href ? "page" : undefined}>{n.label}</Link>
         ))}
       </nav>
@@ -60,7 +62,7 @@ export function Header() {
           <button type="button" className="sheet-x" onClick={close} aria-label="Close menu"><span /><span /></button>
         </div>
         <nav aria-label="Primary, phone">
-          {[...NAV, { label: "Reservations", href: "/reservations" }, { label: "Gallery", href: "/gallery" }].map((n) => (
+          {[...PAGES, { label: "Gallery", href: "/gallery" }].map((n) => (
             <Link key={n.href} href={n.href} onClick={close} aria-current={path === n.href ? "page" : undefined}>{n.label}</Link>
           ))}
         </nav>

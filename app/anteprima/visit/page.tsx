@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import { HoursTable, OpenStatus } from "@/components/site/OpenStatus";
 import { Call, Go, MAPS } from "@/components/site/parts";
-import { BUSINESS } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Visit & hours",
@@ -13,7 +12,7 @@ export default function VisitPage() {
   return (
     <>
       <section className="top top-visit">
-        <h1 className="h-xxl">106 Buena Vista Dr SE</h1>
+        <h1 className="h-xxl"><span>106 Buena</span> <span>Vista Dr SE</span></h1>
         <div className="top-side">
           <p>Albuquerque, NM 87106. Right across from UNM.</p>
           <OpenStatus />
@@ -47,7 +46,6 @@ export default function VisitPage() {
           <p>Walk in, or call ahead for a table. For questions about access or accommodations, call before your visit and we’ll help.</p>
           <div className="row-act"><Call /><Go href="/reservations" look="line">Reservations</Go></div>
         </div>
-        <p className="find-tel"><a href={BUSINESS.phoneHref}>{BUSINESS.phone}</a></p>
       </section>
     </>
   );
