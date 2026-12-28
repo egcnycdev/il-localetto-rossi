@@ -15,6 +15,7 @@ const PHOTOS = [
   { src: "layered-dessert", w: 2048, h: 1736, alt: "Lemon dessert in a glass with a raspberry", cap: "Dolci" },
   { src: "penne-pasta", w: 1350, h: 1800, alt: "Penne in red sauce with grilled sausage", cap: "Sausage Arrabbiata" },
   { src: "creamy-pasta-oval", w: 1350, h: 1800, alt: "Creamy baked pasta in an oval dish", cap: "Baked and creamy" },
+  { src: "exterior-buena-vista", w: 480, h: 640, alt: "The restaurant’s stucco front and oval tricolor sign in evening light", cap: "Out front, on Buena Vista" },
 ];
 
 export default function GalleryPage() {
