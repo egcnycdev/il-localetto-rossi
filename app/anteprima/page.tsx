@@ -3,7 +3,7 @@ import Link from "next/link";
 import { HoursTable, OpenStatus } from "@/components/site/OpenStatus";
 import { Call, Go, MAPS, Order, Price } from "@/components/site/parts";
 import { Plate, type PlateName } from "@/components/site/Plate";
-import { find, lowest, SECTIONS, TRAYS } from "@/lib/menu";
+import { find, lowest, price, SECTIONS, TRAYS } from "@/lib/menu";
 import { BUSINESS } from "@/lib/site";
 
 const COURSES: { dish: string; plate: PlateName; course: string; look: string; id: string }[] = [
@@ -74,7 +74,7 @@ export default function HomePage() {
             <li key={s.id}>
               <Link href={`/menus#${s.id}`}>
                 <span className="index-name">{s.title}</span>
-                <span className="index-meta">{s.items.length} from <Price value={lowest(s)} /></span>
+                <span className="index-meta">from ${price(lowest(s))}</span>
               </Link>
             </li>
           ))}
