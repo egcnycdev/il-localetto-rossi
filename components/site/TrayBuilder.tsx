@@ -47,8 +47,11 @@ export function TrayBuilder({ groups }: { groups: Group[] }) {
             </ul>
           </section>
         ))}
+        {count > 0 && (
+          <a className="tally" href="#slip"><span>{count} {count === 1 ? "tray" : "trays"}, about ${total}</span><span>See your order</span></a>
+        )}
       </div>
-      <aside className="slip" aria-live="polite">
+      <aside id="slip" className="slip" aria-live="polite">
         <h3>Your order</h3>
         {picked.length === 0 ? (
           <p>Add trays and they’ll land here, ready to read out when you call.</p>

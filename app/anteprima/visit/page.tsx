@@ -28,14 +28,14 @@ export default function VisitPage() {
         </div>
         <a className="map" href={MAPS} target="_blank" rel="noopener noreferrer" aria-label="Open the address in Google Maps">
           <svg viewBox="0 0 600 460" role="img" aria-label="Simple map: the restaurant is on Buena Vista Drive, just south of Central Avenue, with UNM on the north side of Central">
-            <path fill="#cfe3a8" d="M0 0h600v176H0z" />
-            <path fill="#fff" d="M0 176h600v44H0zM286 220h34v240h-34z" />
-            <path stroke="#c4161c" strokeWidth="3" strokeDasharray="14 12" d="M0 198h600" fill="none" />
+            <path fill="#cfe3a8" d="M-900-900h2400v1076H-900z" />
+            <path fill="#fff" d="M-900 176h2400v44H-900zM286 220h34v900h-34z" />
+            <path stroke="#c4161c" strokeWidth="3" strokeDasharray="14 12" d="M-900 198h2400" fill="none" />
             <text x="40" y="104" className="map-unm">UNM</text>
             <text x="40" y="250" className="map-st">Central Ave</text>
-            <text x="-446" y="272" transform="rotate(-90)" className="map-st">Buena Vista Dr</text>
-            <g transform="translate(303 300)"><ellipse rx="62" ry="36" fill="#fff" stroke="#fff" strokeWidth="8" /><clipPath id="mo"><ellipse rx="60" ry="34" /></clipPath><g clipPath="url(#mo)"><path fill="#12693a" d="M-60-34h42v68h-42z" /><path fill="#c4161c" d="M18-34h42v68H18z" /></g></g>
-            <text x="388" y="309" className="map-here">You’re here</text>
+            <text x="338" y="250" className="map-st">Buena Vista Dr</text>
+            <g transform="translate(303 296)"><ellipse rx="64" ry="38" fill="#fff" stroke="#22090b" strokeWidth="5" /><clipPath id="mo"><ellipse rx="60" ry="34" /></clipPath><g clipPath="url(#mo)"><path fill="#12693a" d="M-60-34h42v68h-42z" /><path fill="#c4161c" d="M18-34h42v68H18z" /></g></g>
+            <text x="386" y="312" className="map-here">You’re here</text>
           </svg>
           <span>Open in Google Maps</span>
         </a>
