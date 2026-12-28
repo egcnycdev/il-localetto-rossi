@@ -25,7 +25,7 @@ function Pass({ card }: { card: DemoCard }) {
         <p>Il Localetto Rossi</p>
         <p>Balance<b>{money(left(card))}</b></p>
       </div>
-      <div className="pass-art"><p>{money(card.amount)}</p></div>
+      <div className="pass-art"><p>Gift card</p></div>
       <div className="pass-row">
         <span>For<b>{card.to || "You"}</b></span>
         <span style={{ textAlign: "right" }}>From<b>{card.from || "A friend"}</b></span>
@@ -181,7 +181,7 @@ export function GiftDemo({ dishes }: { dishes: Dish[] }) {
         <Dialog box={wallet} label="In Apple Wallet" wallet>
           <h2>In Apple Wallet</h2>
           <Pass card={card} />
-          <p>A picture of the saved card. When they spend, the balance changes by itself. This demo saves nothing to your phone.</p>
+          <p>A picture of the saved card. Spend from the card and the balance here changes by itself. This demo saves nothing to your phone.</p>
           <button type="button" className="btn-r btn-white" onClick={() => wallet.current?.close()}>Done</button>
         </Dialog>
 
@@ -261,7 +261,7 @@ export function GiftDemo({ dishes }: { dishes: Dish[] }) {
       </form>
 
       <Dialog box={pay} label="Demo checkout">
-        <h2>Checkout, without the check</h2>
+        <h2>Checkout</h2>
         <p className="slip-total"><span>Rossi gift card{to.trim() ? ` for ${to.trim()}` : ""}</span><strong>{money(value)}</strong></p>
         <p className="gd-warn"><b>This is a demo.</b> It asks for no card details and charges nothing. On the real thing, the guest pays here.</p>
         <button type="button" className="btn-r btn-red" onClick={buy}>Pretend I paid</button>
