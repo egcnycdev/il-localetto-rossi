@@ -25,7 +25,7 @@ export function Reviews() {
           <figure className="rev" key={r.name}>
             <Stars n={r.stars} />
             <blockquote>“{r.text}”</blockquote>
-            <figcaption><b>{r.name}</b>Google review, {r.when}</figcaption>
+            <figcaption><b>{r.name}</b>Google, {r.when}</figcaption>
           </figure>
         ))}
         <p className="revs-note">Excerpts we picked from public Google reviews. Rating and count as of {data.readOn}.</p>
