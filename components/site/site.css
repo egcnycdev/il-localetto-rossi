@@ -214,7 +214,7 @@ body:has(.site) { background: #c4161c; }
 .msec { position: relative; padding-top: 72px; }
 .msec > header { display: grid; gap: 8px; margin-bottom: 26px; }
 .msec h2 { font-size: clamp(50px, 6vw, 100px); line-height: .92; letter-spacing: -.04em; color: var(--red); max-width: 9em; }
-.msec-strip { --sq: 96px; position: relative; height: 56vw; max-height: 380px; margin: 0 calc(var(--pad) * -1) 44px; overflow: hidden; }
+.msec-strip { --sq: 96px; position: relative; height: 56vw; max-height: 380px; margin: 0 calc(var(--pad) * -1) 44px; overflow: clip; }
 .msec-strip .msec-plate { position: absolute; left: 50%; top: 50%; width: min(86vw, 560px); translate: -50% -50%; }
 .msec-photo { position: relative; aspect-ratio: 4/3; margin: 0 calc(var(--pad) * -1) 26px; }
 .msec-photo img { object-fit: cover; object-position: 50% 38%; }
