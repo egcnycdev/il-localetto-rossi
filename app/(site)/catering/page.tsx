@@ -1,60 +1,35 @@
 import type { Metadata } from "next";
-import { PageHero } from "@/components/PageHero";
-import { ButtonLink } from "@/components/Button";
-import { MENU, BUSINESS, money } from "@/lib/site";
+import { Call } from "@/components/site/parts";
+import { Plate } from "@/components/site/Plate";
+import { TrayBuilder } from "@/components/site/TrayBuilder";
+import { TRAYS } from "@/lib/menu";
 
 export const metadata: Metadata = {
   title: "Catering",
-  description:
-    "Office lunches, campus gatherings and family celebrations. Call Il Localetto Rossi to plan trays, group pricing and availability.",
+  description: "Office lunches, campus gatherings and family celebrations. Build a catering order from Il Localetto Rossi’s trays, then call 505-355-5953 to book it.",
 };
 
 export default function CateringPage() {
   return (
     <>
-      <PageHero
-        title="Catering"
-        lead="Office lunches, campus gatherings and family celebrations. One call to plan your larger order."
-        image={{ src: "/images/meatball-sandwich.jpg", alt: "Meatball sandwich with fries at Il Localetto Rossi" }}
-        priority
-      />
-
-      <section className="section">
-        <div className="container-rossi">
-          <h2 className="t-heading max-w-[18ch]">Catering starts with a quick call</h2>
-          <div className="mt-8">
-            <ButtonLink href={BUSINESS.phoneHref} look="primary">Call {BUSINESS.phone}</ButtonLink>
-          </div>
-          <div className="t-body mt-8 max-w-[60ch] space-y-4" style={{ color: "var(--color-soft)" }}>
-            <p>Planning an office lunch, campus gathering or family celebration? Call us to discuss trays, group pricing and availability.</p>
-            <p>Have your date, pickup time and guest count ready. Let us know your budget and any dietary needs—we’ll help you plan from there.</p>
-          </div>
+      <section className="top top-plates">
+        <h1 className="h-xxl">Bring the whole table.</h1>
+        <div className="top-side">
+          <p>Office lunches, campus gatherings and family celebrations. Pick your trays below, then give us a call to set the date.</p>
+          <div className="row-act"><Call look="white" /></div>
         </div>
+        <Plate name="gratin" className="top-plate" sizes="(max-width: 899px) 70vw, 40vw" priority />
       </section>
-
-      {/* Catering menu (real data, trays) */}
-      <section className="section pt-0">
-        <div className="container-rossi">
-          <p className="t-label">Catering menu · serves a group</p>
-          <div className="mt-8 grid gap-x-16 gap-y-12 md:grid-cols-2">
-            {MENU.catering.categories.map((c) => (
-              <section key={c.name}>
-                <h3 className="t-subheading">{c.name}</h3>
-                <ul className="mt-4 divide-y" style={{ borderColor: "var(--color-rule)" }}>
-                  {c.items.map((item) => (
-                    <li key={item.name} className="flex items-baseline justify-between gap-6 border-b py-3" style={{ borderColor: "var(--color-rule)" }}>
-                      <span className="t-body">{item.name}</span>
-                      <span className="t-body whitespace-nowrap tabular-nums" style={{ fontVariantNumeric: "tabular-nums" }}>{money(item.price)}</span>
-                    </li>
-                  ))}
-                </ul>
-              </section>
-            ))}
-          </div>
-          <p className="t-small mt-10 max-w-[60ch]" style={{ color: "var(--color-soft)" }}>
-            Tray prices and availability are confirmed by phone. Call {" "}
-            <a href={BUSINESS.phoneHref} style={{ textDecoration: "underline" }}>{BUSINESS.phone}</a> to build your order.
-          </p>
+      <section className="wrap trays-wrap" aria-labelledby="trays-h">
+        <h2 id="trays-h" className="h-xl">Build your order</h2>
+        <TrayBuilder groups={TRAYS} />
+        <div className="ready">
+          <h2 className="h-lg">When you call, have these ready.</h2>
+          <ul>
+            <li><strong>The day</strong> and your pickup time</li>
+            <li><strong>How many</strong> people you’re feeding</li>
+            <li><strong>Your budget</strong> and any dietary needs</li>
+          </ul>
         </div>
       </section>
     </>

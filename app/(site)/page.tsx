@@ -1,84 +1,108 @@
-import { ButtonLink } from "@/components/Button";
-import { PhotoCaption, EditorialBlock } from "@/components/blocks";
+import Image from "next/image";
+import Link from "next/link";
+import { HoursTable, OpenStatus } from "@/components/site/OpenStatus";
+import { Call, Go, MAPS, Order, Price } from "@/components/site/parts";
+import { Plate, type PlateName } from "@/components/site/Plate";
+import { find, lowest, price, SECTIONS, TRAYS } from "@/lib/menu";
 import { BUSINESS } from "@/lib/site";
 
+const COURSES: { dish: string; plate: PlateName; course: string; look: string; id: string }[] = [
+  { dish: "Crispy Calamari", plate: "calamari", course: "To start", look: "c-red", id: "appetizers" },
+  { dish: "Sausage Arrabbiata", plate: "arrabbiata", course: "Then pasta", look: "c-white", id: "classics" },
+  { dish: "Ravioli", plate: "ravioli", course: "And more pasta", look: "c-ink", id: "classics" },
+  { dish: "Chicken Marsala", plate: "marsala", course: "The main event", look: "c-cloth cloth", id: "mains" },
+];
+
 export default function HomePage() {
+  const cake = find("Pistachio Cheesecake");
+  const pastaTrays = TRAYS.find((t) => t.name.includes("Pasta"));
   return (
     <>
-      {/* Hero */}
-      <section className="section">
-        <div className="container-rossi text-center">
-          <p className="t-label">Il Localetto Rossi · Albuquerque</p>
-          <h1 className="t-heading mx-auto mt-5 max-w-[22ch]" style={{ fontSize: "clamp(40px, 7vw, 72px)" }}>Good food. Good company.</h1>
-          <p className="t-lead mx-auto mt-6 max-w-[34ch]" style={{ color: "var(--color-soft)", fontSize: "clamp(19px, 2.4vw, 24px)" }}>
-            Generous Italian plates, a warm welcome, and a table for you. Right across from UNM.
-          </p>
-          <div className="mt-9 flex flex-wrap items-center justify-center gap-4">
-            <ButtonLink href={BUSINESS.ordering.url} look="primary" external>Order pickup</ButtonLink>
-            <ButtonLink href="/menus" look="ghost">Explore the menu</ButtonLink>
+      <section className="hero" aria-labelledby="name">
+        <h1 id="name" className="hero-name"><span>Il Localetto</span> <span>Rossi</span></h1>
+        <div className="hero-table cloth" aria-hidden />
+        <Plate name="ravioli" className="hero-p1" sizes="(max-width: 899px) 62vw, 36vw" priority decorative />
+        <Plate name="arrabbiata" className="hero-p2" sizes="(max-width: 899px) 82vw, 46vw" priority decorative />
+        <Plate name="marsala" className="hero-p3" sizes="(max-width: 899px) 60vw, 34vw" priority decorative />
+        <div className="card hero-card">
+          <p className="card-line">The little red place across from UNM.</p>
+          <OpenStatus />
+          <div className="card-act"><Order /><Go href="/menus" look="line">See the menu</Go></div>
+        </div>
+      </section>
+
+      <section className="say wrap">
+        <p className="say-big">Red walls. Checkered cloths. <em>Sinatra on the speakers.</em></p>
+        <div className="say-side">
+          <p>Generous Italian plates, a warm welcome and a table for you. Come in, call ahead, or pick up dinner on the way home.</p>
+          <Link className="more" href="/our-story">Our story</Link>
+        </div>
+      </section>
+
+      <div className="courses">
+        <h2 className="sr">Dinner, plate by plate</h2>
+        {COURSES.map((c) => {
+          const d = find(c.dish);
+          return (
+            <section key={c.dish} className={`course ${c.look}`}>
+              <Plate name={c.plate} className="course-plate" sizes="(max-width: 899px) 96vw, 60vw" />
+              <div className="course-copy">
+                <p className="course-when">{c.course}</p>
+                <h3 className="course-name">{c.dish}</h3>
+                {d.desc && <p className="course-desc">{d.desc}</p>}
+                <p className="course-foot"><Price value={d.price} /><Link className="more" href={`/menus#${c.id}`}>On the menu</Link></p>
+              </div>
+            </section>
+          );
+        })}
+        <section className="course c-photo">
+          <div className="course-shot">
+            <Image src="/images/pistachio-cheesecake.jpg" alt="A slice of pistachio cheesecake with whipped cream and crushed pistachios" fill sizes="(max-width: 899px) 100vw, 60vw" />
           </div>
-        </div>
-      </section>
-
-      {/* Signature photos */}
-      <section className="section pt-0">
-        <div className="container-rossi grid gap-6 md:grid-cols-2">
-          <PhotoCaption src="/images/penne-pasta.jpg" alt="Penne pasta at Il Localetto Rossi" caption="Italian comfort, made for your appetite." priority ratio="5 / 4" />
-          <PhotoCaption src="/images/pistachio-cheesecake.jpg" alt="Pistachio cheesecake" caption="Save a little room for something sweet." ratio="5 / 4" />
-        </div>
-      </section>
-
-      {/* Editorial */}
-      <section className="section" style={{ background: "var(--color-parchment)" }}>
-        <div className="container-rossi grid items-center gap-10 md:grid-cols-2 md:gap-16">
-          <EditorialBlock eyebrow="At our table" heading="A little Italian. A lot of heart.">
-            Pasta, family favorites and something for everyone. Warm, simple and unpretentious — the kind of place you come back to.
-          </EditorialBlock>
-          <PhotoCaption src="/images/ravioli-mushroom-cream.jpg" alt="Ravioli in mushroom cream sauce" ratio="4 / 5" />
-        </div>
-      </section>
-
-      {/* Dish grid */}
-      <section className="section">
-        <div className="container-rossi">
-          <p className="t-label">From the kitchen</p>
-          <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            <PhotoCaption src="/images/chicken-marsala.jpg" alt="Chicken Marsala" caption="Chicken Marsala" ratio="1 / 1" sizes="(max-width:640px) 100vw, (max-width:1024px) 50vw, 340px" />
-            <PhotoCaption src="/images/crispy-calamari.jpg" alt="Crispy calamari with lemon and dipping sauces" caption="Crispy Calamari" ratio="1 / 1" sizes="(max-width:640px) 100vw, (max-width:1024px) 50vw, 340px" />
-            <PhotoCaption src="/images/meatball-sandwich.jpg" alt="Meatball sandwich with fries" caption="Meatball sandwich" ratio="1 / 1" sizes="(max-width:640px) 100vw, (max-width:1024px) 50vw, 340px" />
-            <PhotoCaption src="/images/savory-cakes-toast.jpg" alt="Savory cakes with toasted bread" caption="Shared plates" ratio="1 / 1" sizes="(max-width:640px) 100vw, (max-width:1024px) 50vw, 340px" />
-            <PhotoCaption src="/images/creamy-pasta-oval.jpg" alt="Creamy pasta served in an oval dish" caption="Creamy pastas" ratio="1 / 1" sizes="(max-width:640px) 100vw, (max-width:1024px) 50vw, 340px" />
-            <PhotoCaption src="/images/layered-dessert.jpg" alt="Layered dessert with a raspberry" caption="Dolci" ratio="1 / 1" sizes="(max-width:640px) 100vw, (max-width:1024px) 50vw, 340px" />
+          <div className="course-copy">
+            <p className="course-when">Save room</p>
+            <h3 className="course-name">Pistachio Cheesecake</h3>
+            <p className="course-foot"><Price value={cake.price} /><Link className="more" href="/menus#dolci">All the dolci</Link></p>
           </div>
+        </section>
+      </div>
+
+      <section className="index wrap" aria-labelledby="index-h">
+        <h2 id="index-h" className="h-xl">The menu</h2>
+        <ul>
+          {SECTIONS.filter((s) => !["add", "lunch"].includes(s.id)).map((s) => (
+            <li key={s.id}>
+              <Link href={`/menus#${s.id}`}>
+                <span className="index-name">{s.title}</span>
+                <span className="index-meta">from ${price(lowest(s))}</span>
+              </Link>
+            </li>
+          ))}
+        </ul>
+        <div className="row-act"><Go href="/menus">Read the whole menu</Go><Order look="line" /></div>
+      </section>
+
+      <section className="crowd">
+        <div className="wrap">
+          <h2 className="h-xl">Feeding a crowd?</h2>
+          <div className="crowd-copy">
+            <p>Office lunches, campus gatherings, family celebrations. Trays of pasta start at ${pastaTrays ? lowest(pastaTrays) : 85}, and one call plans the rest.</p>
+            <Go href="/catering" look="white">Build your order</Go>
+          </div>
+          <Plate name="gratin" className="crowd-plate" sizes="(max-width: 899px) 60vw, 34vw" />
         </div>
       </section>
 
-      {/* Visit teaser */}
-      <section className="section" style={{ background: "var(--color-parchment)" }}>
-        <div className="container-rossi grid gap-10 md:grid-cols-[1.2fr_1fr] md:items-center">
-          <div>
-            <p className="t-label">Find us</p>
-            <h2 className="t-heading mt-4">Right across from UNM.</h2>
-            <p className="t-body mt-6 max-w-[40ch]" style={{ color: "var(--color-soft)" }}>
-              {BUSINESS.address.full}. Walk in, call ahead, or order pickup — we’ll have a plate ready.
-            </p>
-            <div className="mt-8 flex flex-wrap gap-4">
-              <ButtonLink href="/visit" look="ghost">Visit &amp; hours</ButtonLink>
-              <ButtonLink href={BUSINESS.phoneHref} look="primary">Call {BUSINESS.phone}</ButtonLink>
-            </div>
-          </div>
-          <dl className="t-body rounded border p-6" style={{ borderColor: "var(--color-rule)", background: "var(--color-ivory)" }}>
-            <p className="t-label" style={{ color: "var(--color-brass)" }}>Hours</p>
-            <div className="mt-4 space-y-2">
-              {BUSINESS.hours.map((h) => (
-                <div key={h.days} className="flex items-baseline justify-between gap-4 border-b pb-2" style={{ borderColor: "var(--color-rule)" }}>
-                  <dt>{h.days}</dt>
-                  <dd style={{ color: "var(--color-soft)" }}>{h.time}</dd>
-                </div>
-              ))}
-            </div>
-          </dl>
+      <section className="find wrap" aria-labelledby="find-h">
+        <div className="find-photo">
+          <Image src="/images/exterior-buena-vista.jpg" alt="The restaurant’s stucco front and oval tricolor sign in evening light" width={480} height={640} sizes="(max-width: 899px) 60vw, 26vw" />
         </div>
+        <div className="find-copy">
+          <h2 id="find-h" className="h-lg">Look for the oval sign on Buena Vista.</h2>
+          <p className="find-addr">{BUSINESS.address.full}</p>
+          <div className="row-act"><Go href={MAPS}>Get directions</Go><Call look="line" /></div>
+        </div>
+        <HoursTable />
       </section>
     </>
   );

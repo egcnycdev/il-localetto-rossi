@@ -7,6 +7,7 @@ const gilda = Gilda_Display({
   weight: "400",
   subsets: ["latin"],
   display: "swap",
+  preload: false,
   variable: "--font-gilda",
 });
 
@@ -14,25 +15,24 @@ const figtree = Figtree({
   weight: ["400", "500", "600"],
   subsets: ["latin"],
   display: "swap",
+  preload: false,
   variable: "--font-figtree",
 });
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Il Localetto Rossi · Family-style Italian in Albuquerque",
+    default: "Il Localetto Rossi · Italian across from UNM, Albuquerque",
     template: "%s · Il Localetto Rossi",
   },
   description:
-    "Warm, affordable, family-style Italian across from UNM in Albuquerque. Generous plates, a warm welcome, and a table for you.",
+    "Red walls, checkered cloths and generous Italian plates, right across from UNM in Albuquerque. See the menu, order pickup or call 505-355-5953.",
   openGraph: {
     type: "website",
     siteName: "Il Localetto Rossi",
-    title: "Il Localetto Rossi · Family-style Italian in Albuquerque",
-    description:
-      "Generous Italian plates, a warm welcome, and a table for you. Right across from UNM.",
-    url: SITE_URL,
-    images: [{ url: "/images/penne-pasta.jpg", width: 1200, height: 900, alt: "Penne pasta at Il Localetto Rossi" }],
+    title: "Il Localetto Rossi",
+    description: "Red walls, checkered cloths and generous Italian plates, right across from UNM.",
+    images: [{ url: "/images/share.jpg", width: 1200, height: 630, alt: "Il Localetto Rossi: three plates of pasta and chicken Marsala on a red checkered cloth" }],
   },
   twitter: { card: "summary_large_image" },
   robots: { index: true, follow: true },

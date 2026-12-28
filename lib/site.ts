@@ -11,20 +11,6 @@ export const NAV = [
   { label: "Visit & hours", href: "/visit" },
 ] as const;
 
-export const FOOTER_EXPLORE = [
-  { label: "Menus", href: "/menus" },
-  { label: "Reservations", href: "/reservations" },
-  { label: "Our Story", href: "/our-story" },
-  { label: "Catering", href: "/catering" },
-] as const;
-
-export const FOOTER_MORE = [
-  { label: "Gallery", href: "/gallery" },
-  { label: "Visit", href: "/visit" },
-  { label: "Privacy", href: "/privacy" },
-  { label: "Terms", href: "/terms" },
-] as const;
-
 export const SITE_URL = "https://il-localetto-rossi.vercel.app";
 
 export function money(n: number): string {

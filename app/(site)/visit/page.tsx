@@ -1,100 +1,50 @@
 import type { Metadata } from "next";
-import { PageHero } from "@/components/PageHero";
-import { ButtonLink } from "@/components/Button";
-import { BUSINESS } from "@/lib/site";
+import Image from "next/image";
+import { HoursTable, OpenStatus } from "@/components/site/OpenStatus";
+import { Call, Go, MAPS } from "@/components/site/parts";
 
 export const metadata: Metadata = {
-  title: "Visit & Hours",
-  description:
-    "Find Il Localetto Rossi at 106 Buena Vista Dr SE, across from UNM in Albuquerque. Hours, directions and phone: 505-355-5953.",
+  title: "Visit & hours",
+  description: "Il Localetto Rossi is at 106 Buena Vista Dr SE, across from UNM in Albuquerque. Hours, directions and phone: 505-355-5953.",
 };
-
-const MAPS_QUERY = encodeURIComponent("Il Localetto Rossi, 106 Buena Vista Dr SE, Albuquerque, NM 87106");
 
 export default function VisitPage() {
   return (
     <>
-      <PageHero
-        title="Visit"
-        lead="106 Buena Vista Dr SE, Albuquerque, NM 87106. Across from UNM. Call 505-355-5953."
-        image={{ src: "/images/ravioli-mushroom-cream.jpg", alt: "A plated dish at Il Localetto Rossi" }}
-        priority
-      />
-
-      <section className="section">
-        <div className="container-rossi grid gap-12 md:grid-cols-2">
-          <div>
-            {/* Contact */}
-            <p className="t-label" style={{ color: "var(--color-brass)" }}>Find us</p>
-            <address className="t-body not-italic mt-4" style={{ color: "var(--color-soft)" }}>
-              {BUSINESS.address.full}
-              <div className="mt-3">
-                <a href={BUSINESS.phoneHref} style={{ color: "var(--color-espresso)", fontWeight: 500 }}>{BUSINESS.phone}</a>
-              </div>
-              <div className="mt-3">Reservations by phone only</div>
-            </address>
-
-            <h2 className="t-subheading mt-12">Getting here</h2>
-            <p className="t-body mt-4 max-w-[46ch]" style={{ color: "var(--color-soft)" }}>
-              Find us at 106 Buena Vista Dr SE, across from UNM in Albuquerque.
-            </p>
-
-            <h2 className="t-subheading mt-12">Accessibility</h2>
-            <p className="t-body mt-4 max-w-[46ch]" style={{ color: "var(--color-soft)" }}>
-              For questions about access or accommodations, please call 505-355-5953 before your visit.
-            </p>
-
-            <div className="mt-10 flex flex-wrap gap-4">
-              <ButtonLink href={BUSINESS.phoneHref} look="primary">Call for a table</ButtonLink>
-              <ButtonLink href={`https://www.google.com/maps/search/?api=1&query=${MAPS_QUERY}`} look="ghost" external>Get directions</ButtonLink>
-            </div>
-          </div>
-
-          <div>
-            {/* Hours */}
-            <div className="rounded border p-6" style={{ borderColor: "var(--color-rule)", background: "var(--color-parchment)" }}>
-              <p className="t-label" style={{ color: "var(--color-brass)" }}>Hours</p>
-              <dl className="mt-4 t-body">
-                {BUSINESS.hours.map((h) => (
-                  <div key={h.days} className="flex items-baseline justify-between gap-4 border-b py-2" style={{ borderColor: "var(--color-rule)" }}>
-                    <dt>{h.days}</dt>
-                    <dd style={{ color: "var(--color-soft)" }}>{h.time}</dd>
-                  </div>
-                ))}
-              </dl>
-            </div>
-
-            {/* Directions card */}
-            <a
-              href={`https://www.google.com/maps/search/?api=1&query=${MAPS_QUERY}`}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="group mt-6 block overflow-hidden rounded border"
-              style={{ borderColor: "var(--color-rule)" }}
-            >
-              <div className="relative flex h-[280px] items-center justify-center" style={{ background: "var(--color-espresso)" }}>
-                {/* subtle street-grid motif */}
-                <svg aria-hidden className="absolute inset-0 h-full w-full" style={{ opacity: 0.14 }} preserveAspectRatio="xMidYMid slice">
-                  <defs>
-                    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
-                      <path d="M48 0H0V48" fill="none" stroke="var(--color-rule)" strokeWidth="1" />
-                    </pattern>
-                  </defs>
-                  <rect width="100%" height="100%" fill="url(#grid)" />
-                  <path d="M0 190 L520 140" stroke="var(--color-rule)" strokeWidth="3" fill="none" opacity="0.6" />
-                  <path d="M300 0 L340 280" stroke="var(--color-rule)" strokeWidth="3" fill="none" opacity="0.6" />
-                </svg>
-                <div className="relative text-center" style={{ color: "var(--color-ivory)" }}>
-                  <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="var(--color-terracotta)" strokeWidth="2" className="mx-auto" aria-hidden>
-                    <path d="M12 21s-7-6.3-7-11a7 7 0 1 1 14 0c0 4.7-7 11-7 11Z" fill="var(--color-terracotta)" stroke="none" />
-                    <circle cx="12" cy="10" r="2.5" fill="var(--color-ivory)" />
-                  </svg>
-                  <p className="t-small mt-3" style={{ color: "var(--color-ivory)" }}>106 Buena Vista Dr SE · Across from UNM</p>
-                  <span className="btn btn-ivory mt-4">Open in Google Maps</span>
-                </div>
-              </div>
-            </a>
-          </div>
+      <section className="top top-visit">
+        <h1 className="h-xxl"><span>106 Buena</span> <span>Vista Dr SE</span></h1>
+        <div className="top-side">
+          <p>Albuquerque, NM 87106. Right across from UNM.</p>
+          <OpenStatus />
+          <div className="row-act"><Go href={MAPS} look="white">Get directions</Go></div>
+        </div>
+      </section>
+      <section className="visit wrap">
+        <div className="visit-hours">
+          <h2 className="h-lg">Hours</h2>
+          <HoursTable />
+          <p className="fine">Holiday hours can change. Call ahead to be sure.</p>
+        </div>
+        <a className="map" href={MAPS} target="_blank" rel="noopener noreferrer" aria-label="Open the address in Google Maps">
+          <svg viewBox="0 0 600 460" role="img" aria-label="Simple map: the restaurant is on Buena Vista Drive, just south of Central Avenue, with UNM on the north side of Central">
+            <path fill="#cfe3a8" d="M-900-900h2400v1076H-900z" />
+            <path fill="#fff" d="M-900 176h2400v44H-900zM286 220h34v900h-34z" />
+            <path stroke="#c4161c" strokeWidth="3" strokeDasharray="14 12" d="M-900 198h2400" fill="none" />
+            <text x="40" y="104" className="map-unm">UNM</text>
+            <text x="40" y="250" className="map-st">Central Ave</text>
+            <text x="338" y="250" className="map-st">Buena Vista Dr</text>
+            <g transform="translate(303 296)"><ellipse rx="64" ry="38" fill="#fff" stroke="#22090b" strokeWidth="5" /><clipPath id="mo"><ellipse rx="60" ry="34" /></clipPath><g clipPath="url(#mo)"><path fill="#12693a" d="M-60-34h42v68h-42z" /><path fill="#c4161c" d="M18-34h42v68H18z" /></g></g>
+            <text x="386" y="312" className="map-here">You’re here</text>
+          </svg>
+          <span>Open in Google Maps</span>
+        </a>
+      </section>
+      <section className="find wrap">
+        <div className="find-photo"><Image src="/images/exterior-buena-vista.jpg" alt="The restaurant’s stucco front and oval tricolor sign in evening light" width={480} height={640} sizes="(max-width: 899px) 60vw, 26vw" /></div>
+        <div className="find-copy">
+          <h2 className="h-lg">Look for the oval sign.</h2>
+          <p>Walk in, or call ahead for a table. For questions about access or accommodations, call before your visit and we’ll help.</p>
+          <div className="row-act"><Call /><Go href="/reservations" look="line">Reservations</Go></div>
         </div>
       </section>
     </>
