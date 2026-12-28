@@ -1,0 +1,3 @@
+<!doctype html><meta name="robots" content="noindex"><title>Prova</title><style>body{margin:0;background:#ddd}iframe{border:0;display:block;background:#fff}</style>
+<script>const q=new URLSearchParams(location.search);const n=+(q.get('n')||1);const w=+(q.get('w')||390),h=+(q.get('h')||844);document.write('<div style="display:flex;gap:16px">');for(let i=0;i<n;i++)document.write(`<iframe id="f${i}" width=${w} height=${h} src="${q.get('p')||'/'}"></iframe>`);document.write('</div>');
+addEventListener('load',()=>{for(let i=0;i<n;i++){const f=document.getElementById('f'+i);const y=+(q.get('y'+i)||0);setTimeout(()=>{f.contentWindow.scrollTo({top:y,behavior:'instant'})},1200)}})</script>
