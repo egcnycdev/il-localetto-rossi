@@ -19,7 +19,7 @@ const PHOTOS = [
 
 export default function GalleryPage() {
   return (
-    <>
+    <div className="wall">
       <section className="top top-short"><h1 className="h-xxl">From our tables</h1></section>
       <ul className="gal wrap">
         {PHOTOS.map((p, i) => (
@@ -31,6 +31,6 @@ export default function GalleryPage() {
           </li>
         ))}
       </ul>
-    </>
+    </div>
   );
 }
