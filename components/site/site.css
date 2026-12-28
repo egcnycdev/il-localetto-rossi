@@ -222,7 +222,7 @@ body:has(.site) { background: #c4161c; }
 .ftr ul { display: grid; grid-template-columns: 1fr 1fr; gap: 2px 24px; }
 .ftr li a { display: inline-block; padding: 8px 0; }
 .ftr li a:hover { font-weight: 500; text-decoration: underline; text-underline-offset: 5px; }
-.ftr-name { font-size: 10.9vw; line-height: 1.1; letter-spacing: -.028em; white-space: nowrap; text-align: center; padding-bottom: .06em; }
+.ftr-name { font-size: 10.4vw; line-height: 1.1; letter-spacing: -.028em; white-space: nowrap; text-align: center; padding-bottom: .06em; }
 .ftr-cloth { height: 132px; --sq: 88px; }
 
 /* Inner page tops */
